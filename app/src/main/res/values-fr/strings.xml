@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  VEIL's English text. Translations live in values-<language>/strings.xml and are edited on
+  Lumen's English text. Translations live in values-<language>/strings.xml and are edited on
   Weblate; keep placeholders (%1$s, %2$d) and plural forms as they are.
 --><resources>
     <string name="common_cancel">Annuler</string>
@@ -113,7 +113,7 @@
     <string name="main_view_grid">Grille</string>
     <string name="main_view_square">Carré</string>
     <string name="main_view_aspect_ratio">Format d\'image</string>
-    <string name="main_unlock_VEIL">Débloquer VEIL</string>
+    <string name="main_unlock_lumen">Débloquer VEIL</string>
     <string name="main_pick_choose_photos">Choisir des photos</string>
     <string name="main_pick_choose_a_photo">Choisissez une photo</string>
     <string name="main_pick_choose_videos">Choisissez des vidéos</string>
@@ -310,7 +310,7 @@
     <string name="settings_kw_slide_transition">diaporama avec fondu entre les diapositives</string>
     <string name="settings_kw_slide_shuffle">diaporama en ordre aléatoire</string>
     <string name="settings_kw_slide_repeat">lecture en boucle du diaporama</string>
-    <string name="settings_kw_VEIL_lock">configurer le code d\'accès, modifier le mot de passe, définir le code d\'accès</string>
+    <string name="settings_kw_lumen_lock">configurer le code d\'accès, modifier le mot de passe, définir le code d\'accès</string>
     <string name="settings_kw_biometrics">déverrouillage biométrique : empreinte digitale, reconnaissance faciale</string>
     <string name="settings_kw_app_lock">verrouiller l\'application, ouvrir, protéger</string>
     <string name="settings_kw_lock_after">délai d\'expiration en minutes, verrouillage de l\'application</string>
@@ -378,10 +378,10 @@
     <string name="settings_transition_fade">Fondu</string>
     <string name="settings_shuffle">Lecture aléatoire</string>
     <string name="settings_repeat">Répéter</string>
-    <string name="settings_VEIL_lock">VEIL Lock</string>
-    <string name="settings_VEIL_lock_footer">Le verrouillage de VEIL (code PIN, schéma ou mot de passe) protège l\'application « Hidden » et, grâce à la fonction « App Lock », l\'ensemble de VEIL. Il est distinct du verrouillage d\'écran de votre téléphone.</string>
-    <string name="settings_change_VEIL_lock">Modifier le verrouillage VEIL</string>
-    <string name="settings_set_up_VEIL_lock">Configurer VEIL Lock</string>
+    <string name="settings_lumen_lock">VEIL Lock</string>
+    <string name="settings_lumen_lock_footer">Le verrouillage de VEIL (code PIN, schéma ou mot de passe) protège l\'application « Hidden » et, grâce à la fonction « App Lock », l\'ensemble de VEIL. Il est distinct du verrouillage d\'écran de votre téléphone.</string>
+    <string name="settings_change_lumen_lock">Modifier le verrouillage VEIL</string>
+    <string name="settings_set_up_lumen_lock">Configurer VEIL Lock</string>
     <string name="settings_biometrics">Empreinte digitale ou reconnaissance faciale</string>
     <string name="settings_biometrics_subtitle">Déverrouillage plus rapide</string>
     <string name="settings_app_lock">Verrouillage de l\'application</string>
@@ -400,7 +400,7 @@
     <string name="settings_all_files_subtitle">Dossiers masqués, renommer des albums, dates sur les vidéos</string>
     <string name="settings_location_in_photos">Lieu en images</string>
     <string name="settings_location_in_photos_subtitle">Afficher le lieu où les photos ont été prises</string>
-    <string name="settings_group_VEIL_backup">Sauvegarde VEIL</string>
+    <string name="settings_group_lumen_backup">Sauvegarde VEIL</string>
     <string name="settings_backup_footer">La clé « Hidden » n\'est jamais fournie ; il est donc impossible de déverrouiller « Hidden » à l\'aide d\'une clé de secours.</string>
     <string name="settings_export_row">Paramètres d\'exportation…</string>
     <string name="settings_export_subtitle">Paramètres, organisation des albums et favoris</string>
@@ -420,7 +420,7 @@
     <string name="settings_software_update">Mise à jour logicielle</string>
     <string name="settings_developer_now_on">Les options pour les développeurs sont activées, dans les Réglages</string>
     <string name="settings_software_update_footer">Les mises à jour proviennent des versions publiées par VEIL sur GitHub. La vérification consiste simplement à demander à GitHub la dernière version ; aucune information vous concernant ou concernant vos photos n\'est transmise.</string>
-    <string name="settings_update_VEIL_version">VEIL %1$s</string>
+    <string name="settings_update_lumen_version">VEIL %1$s</string>
     <string name="settings_update_check_now">Vérifier maintenant</string>
     <string name="settings_update_checking">Vérification en cours…</string>
     <string name="settings_update_downloading">Téléchargement de %1$d%%</string>

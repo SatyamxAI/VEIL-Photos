@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  VEIL's English text. Translations live in values-<language>/strings.xml and are edited on
+  Lumen's English text. Translations live in values-<language>/strings.xml and are edited on
   Weblate; keep placeholders (%1$s, %2$d) and plural forms as they are.
 --><resources>
     <string name="common_cancel">Cancelar</string>
@@ -114,7 +114,7 @@
     <string name="main_view_grid">Cuadrícula</string>
     <string name="main_view_square">Cuadrado</string>
     <string name="main_view_aspect_ratio">Relación de Aspecto</string>
-    <string name="main_unlock_VEIL">Desbloquear VEIL</string>
+    <string name="main_unlock_lumen">Desbloquear VEIL</string>
     <string name="main_pick_choose_photos">Seleccionar Fotos</string>
     <string name="main_pick_choose_a_photo">Selecciona una Foto</string>
     <string name="main_pick_choose_videos">Seleccionar Videos</string>

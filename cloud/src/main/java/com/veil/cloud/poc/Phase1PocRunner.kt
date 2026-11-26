@@ -218,7 +218,7 @@ class Phase1PocRunner(
             }
 
             if (useCrypt) {
-                val obscured = transport.obscure(cryptPassword!!)
+                val obscured = transport.obscure(cryptPassword)
                 val cryptParams = JSONObject()
                     .put("remote", "$remoteBase:VEIL_POC_TEST")
                     .put("filename_encryption", "standard")

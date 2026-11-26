@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  VEIL's English text. Translations live in values-<language>/strings.xml and are edited on
+  Lumen's English text. Translations live in values-<language>/strings.xml and are edited on
   Weblate; keep placeholders (%1$s, %2$d) and plural forms as they are.
 --><resources>
     <string name="common_cancel">取消</string>
@@ -103,7 +103,7 @@
     <string name="main_view_grid">网格</string>
     <string name="main_view_square">正方形</string>
     <string name="main_view_aspect_ratio">宽高比</string>
-    <string name="main_unlock_VEIL">解锁 VEIL</string>
+    <string name="main_unlock_lumen">解锁 VEIL</string>
     <string name="main_pick_choose_photos">选择照片</string>
     <string name="main_pick_choose_a_photo">选择一张照片</string>
     <string name="main_pick_choose_videos">选择视频</string>
@@ -396,7 +396,7 @@
     <string name="settings_kw_slide_transition">幻灯片 淡入淡出 滑动</string>
     <string name="settings_kw_slide_shuffle">幻灯片 随机 顺序</string>
     <string name="settings_kw_slide_repeat">幻灯片 循环</string>
-    <string name="settings_kw_VEIL_lock">PIN 图案 密码 修改 设置 解锁密码</string>
+    <string name="settings_kw_lumen_lock">PIN 图案 密码 修改 设置 解锁密码</string>
     <string name="settings_kw_biometrics">生物识别 解锁 指纹 面部</string>
     <string name="settings_kw_app_lock">锁定 应用 打开 保护</string>
     <string name="settings_kw_lock_after">超时 分钟 应用锁</string>
@@ -475,10 +475,10 @@
     <string name="settings_transition_fade">淡入淡出</string>
     <string name="settings_shuffle">随机播放</string>
     <string name="settings_repeat">循环播放</string>
-    <string name="settings_VEIL_lock">VEIL 锁</string>
-    <string name="settings_VEIL_lock_footer">VEIL 锁（PIN、图案或密码）用于保护「已隐藏」内容，开启应用锁后还可保护整个 VEIL。它独立于手机的锁屏密码。</string>
-    <string name="settings_change_VEIL_lock">更改 VEIL 锁</string>
-    <string name="settings_set_up_VEIL_lock">设置 VEIL 锁</string>
+    <string name="settings_lumen_lock">VEIL 锁</string>
+    <string name="settings_lumen_lock_footer">VEIL 锁（PIN、图案或密码）用于保护「已隐藏」内容，开启应用锁后还可保护整个 VEIL。它独立于手机的锁屏密码。</string>
+    <string name="settings_change_lumen_lock">更改 VEIL 锁</string>
+    <string name="settings_set_up_lumen_lock">设置 VEIL 锁</string>
     <string name="settings_biometrics">指纹或面部识别</string>
     <string name="settings_biometrics_subtitle">更快解锁</string>
     <string name="settings_app_lock">应用锁</string>
@@ -504,7 +504,7 @@
     <string name="settings_all_files_subtitle">用于隐藏文件夹、重命名相册和修改视频日期</string>
     <string name="settings_location_in_photos">照片位置信息</string>
     <string name="settings_location_in_photos_subtitle">显示照片的拍摄地点</string>
-    <string name="settings_group_VEIL_backup">VEIL 备份</string>
+    <string name="settings_group_lumen_backup">VEIL 备份</string>
     <string name="settings_backup_footer">备份不包含「已隐藏」的解锁凭据，因此无法通过备份解锁隐藏内容。</string>
     <string name="settings_export_row">导出设置…</string>
     <string name="settings_export_subtitle">设置、相册排列和收藏</string>
@@ -530,7 +530,7 @@
     <string name="settings_developer_now_on">开发者选项已开启，可在设置中找到</string>
     <string name="settings_software_update">软件更新</string>
     <string name="settings_software_update_footer">更新来自 VEIL 在 GitHub 上发布的版本。检查更新时仅向 GitHub 查询最新版本，不会发送有关你或照片的任何信息。</string>
-    <string name="settings_update_VEIL_version">VEIL %1$s</string>
+    <string name="settings_update_lumen_version">VEIL %1$s</string>
     <string name="settings_update_check_now">立即检查</string>
     <string name="settings_update_checking">正在检查…</string>
     <string name="settings_update_downloading">正在下载 %1$d%%</string>
