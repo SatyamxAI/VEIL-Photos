@@ -92,7 +92,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: actions/download-artifact@d3f86a106a0bac45b5838078e36cf38b85af677262 # v4
+      - uses: actions/download-artifact@v4
         with:
           name: veilbridge-aar
 
