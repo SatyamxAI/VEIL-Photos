@@ -79,7 +79,7 @@ class GalleryActivity : ComponentActivity() {
     /** Hands the chosen items back to the app that asked, with permission to read them. */
     private fun returnPicked(items: List<MediaItem>) {
         if (items.isEmpty()) return
-        val clip = ClipData.newUri(contentResolver, "Lumen", items.first().uri)
+        val clip = ClipData.newUri(contentResolver, "VEIL", items.first().uri)
         items.drop(1).forEach { clip.addItem(ClipData.Item(it.uri)) }
         val result = Intent().apply {
             data = items.first().uri

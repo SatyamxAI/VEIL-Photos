@@ -425,6 +425,7 @@ private fun MainState.Scaffold(
         when {
             page == SettingsLicenses -> settingsCategoryPage(SettingsCategory.About)
             page == SettingsExcluded -> settingsCategoryPage(SettingsCategory.Library)
+            page == SettingsCloudPoc -> settingsCategoryPage(SettingsCategory.Backup)
             page?.startsWith(SettingsCategoryPrefix) == true -> SettingsMain
             else -> null
         }

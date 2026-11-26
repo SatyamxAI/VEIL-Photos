@@ -24,8 +24,8 @@ import java.net.URL
  * those builds when distribution is set up.
  */
 object Updater {
-    const val RepoUrl = "https://github.com/subhashhhhhh/Lumen"
-    private const val LatestApi = "https://api.github.com/repos/subhashhhhhh/Lumen/releases/latest"
+    const val RepoUrl = "https://github.com/SatyamxAI/VEIL-Photos"
+    private const val LatestApi = "https://api.github.com/repos/SatyamxAI/VEIL-Photos/releases/latest"
 
     class Release(
         val version: String,
@@ -108,7 +108,7 @@ object Updater {
     /** Downloads the release's APK into the cache, reporting 0..1. */
     suspend fun download(context: Context, release: Release, onProgress: (Float) -> Unit): File = withContext(Dispatchers.IO) {
         val dir = File(context.cacheDir, "updates").apply { deleteRecursively(); mkdirs() }
-        val file = File(dir, "Lumen-${release.version}.apk")
+        val file = File(dir, "VEIL-${release.version}.apk")
         val connection = (URL(release.apkUrl).openConnection() as HttpURLConnection).apply {
             connectTimeout = 15_000
             readTimeout = 30_000

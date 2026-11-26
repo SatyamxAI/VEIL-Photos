@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  Lumen's English text. Translations live in values-<language>/strings.xml and are edited on
+  VEIL's English text. Translations live in values-<language>/strings.xml and are edited on
   Weblate; keep placeholders (%1$s, %2$d) and plural forms as they are.
 --><resources>
     <string name="common_cancel">Cancelar</string>
@@ -114,7 +114,7 @@
     <string name="main_view_grid">Cuadrícula</string>
     <string name="main_view_square">Cuadrado</string>
     <string name="main_view_aspect_ratio">Relación de Aspecto</string>
-    <string name="main_unlock_lumen">Desbloquear Lumen</string>
+    <string name="main_unlock_VEIL">Desbloquear VEIL</string>
     <string name="main_pick_choose_photos">Seleccionar Fotos</string>
     <string name="main_pick_choose_a_photo">Selecciona una Foto</string>
     <string name="main_pick_choose_videos">Seleccionar Videos</string>
@@ -135,10 +135,10 @@
     <string name="main_favorites_import_found">Se encontraron %1$d de %2$d; se marcarán %3$d como favoritos</string>
     <string name="main_settings_exported">Configuración exportada</string>
     <string name="main_backup_save_failed">No se ha podido guardar la copia de seguridad</string>
-    <string name="main_backup_bad_file">Eso no es una copia de seguridad de Lumen</string>
+    <string name="main_backup_bad_file">Eso no es una copia de seguridad de VEIL</string>
     <string name="main_settings_restored">Configuración restaurada</string>
     <string name="main_all_files_title">Ocultar necesita ««Acceso a todos los archivos</string>
-    <string name="main_all_files_message">El índice multimedia de Android omite intencionalmente las fotos ocultas, por lo que Lumen debe acceder directamente al almacenamiento para ocultarlas y mostrarlas. Ningún archivo sale de tu teléfono.</string>
+    <string name="main_all_files_message">El índice multimedia de Android omite intencionalmente las fotos ocultas, por lo que VEIL debe acceder directamente al almacenamiento para ocultarlas y mostrarlas. Ningún archivo sale de tu teléfono.</string>
     <string name="main_open_settings">Abrir Configuración</string>
     <string name="main_reset_lock_title">¿Restablecer el bloqueo de elementos ocultos?</string>
     <string name="main_reset_lock_message">Tu móvil no tiene bloqueo de pantalla, así que cualquiera que lo tenga en sus manos podría hacer esto. Las fotos ocultas siguen ocultas; a continuación, configurarás un nuevo bloqueo.</string>
@@ -154,9 +154,9 @@
         <item quantity="other">¿Mostrar %1$d carpetas ocultas?</item>
     </plurals>
     <plurals name="main_unhide_folders_message">
-        <item quantity="one">Esta carpeta está oculta por completo, por lo que los %1$d elementos que contienen volverán a aparecer en la biblioteca de Lumen y en otras aplicaciones de galería.</item>
-        <item quantity="many">Estas carpetas están ocultas por completo, por lo que los %1$d elementos que contienen volverán a aparecer en la biblioteca de Lumen y en otras aplicaciones de galería.</item>
-        <item quantity="other">Estas carpetas están ocultas por completo, por lo que los %1$d elementos que contienen volverán a aparecer en la biblioteca de Lumen y en otras aplicaciones de galería.</item>
+        <item quantity="one">Esta carpeta está oculta por completo, por lo que los %1$d elementos que contienen volverán a aparecer en la biblioteca de VEIL y en otras aplicaciones de galería.</item>
+        <item quantity="many">Estas carpetas están ocultas por completo, por lo que los %1$d elementos que contienen volverán a aparecer en la biblioteca de VEIL y en otras aplicaciones de galería.</item>
+        <item quantity="other">Estas carpetas están ocultas por completo, por lo que los %1$d elementos que contienen volverán a aparecer en la biblioteca de VEIL y en otras aplicaciones de galería.</item>
     </plurals>
     <string name="main_hidden_encrypted_find">Oculto y cifrado. Lo encontrarás en Colecciones → Oculto</string>
     <string name="main_hidden_find">Oculto. Encuéntralo en Colecciones → Oculto</string>
@@ -170,26 +170,26 @@
         <item quantity="other">¿Ocultar %1$d carpetas?</item>
     </plurals>
     <plurals name="main_hide_folder_encrypt_message">
-        <item quantity="one">Todos los %1$d elementos que contiene se cifrarán y se guardarán en la bóveda de Lumen: ninguna otra aplicación podrá verlos. Estarán en Colecciones → Ocultos.</item>
-        <item quantity="many">Todos los %1$d elementos que contienen se cifrarán y se guardarán en la bóveda de Lumen: ninguna otra aplicación podrá verlos. Estarán en Colecciones → Ocultos.</item>
-        <item quantity="other">Todos los %1$d elementos que contienen se cifrarán y se guardarán en la bóveda de Lumen: ninguna otra aplicación podrá verlos. Estarán en Colecciones → Ocultos.</item>
+        <item quantity="one">Todos los %1$d elementos que contiene se cifrarán y se guardarán en la bóveda de VEIL: ninguna otra aplicación podrá verlos. Estarán en Colecciones → Ocultos.</item>
+        <item quantity="many">Todos los %1$d elementos que contienen se cifrarán y se guardarán en la bóveda de VEIL: ninguna otra aplicación podrá verlos. Estarán en Colecciones → Ocultos.</item>
+        <item quantity="other">Todos los %1$d elementos que contienen se cifrarán y se guardarán en la bóveda de VEIL: ninguna otra aplicación podrá verlos. Estarán en Colecciones → Ocultos.</item>
     </plurals>
     <plurals name="main_hide_folders_encrypt_message">
-        <item quantity="one">Todos los %1$d elementos que contienen se cifrarán y se guardarán en la bóveda de Lumen: ninguna otra aplicación podrá verlos. Estarán en Colecciones → Ocultos.</item>
-        <item quantity="many">Todos los %1$d elementos que contienen se cifrarán y se guardarán en la bóveda de Lumen: ninguna otra aplicación podrá verlos. Estarán en Colecciones → Ocultos.</item>
-        <item quantity="other">Todos los %1$d elementos que contienen se cifrarán y se guardarán en la bóveda de Lumen: ninguna otra aplicación podrá verlos. Estarán en Colecciones → Ocultos.</item>
+        <item quantity="one">Todos los %1$d elementos que contienen se cifrarán y se guardarán en la bóveda de VEIL: ninguna otra aplicación podrá verlos. Estarán en Colecciones → Ocultos.</item>
+        <item quantity="many">Todos los %1$d elementos que contienen se cifrarán y se guardarán en la bóveda de VEIL: ninguna otra aplicación podrá verlos. Estarán en Colecciones → Ocultos.</item>
+        <item quantity="other">Todos los %1$d elementos que contienen se cifrarán y se guardarán en la bóveda de VEIL: ninguna otra aplicación podrá verlos. Estarán en Colecciones → Ocultos.</item>
     </plurals>
     <plurals name="main_hide_folder_message">
-        <item quantity="one">Todos los %1$d elementos que contiene se ocultarán de la biblioteca de Lumen y de las aplicaciones que utilizan el índice multimedia de Android, como Google Fotos. Los administradores de archivos y las galerías que acceden directamente al almacenamiento aún podrán verlos. Estarán en Colecciones → Ocultos.</item>
-        <item quantity="many">Todos los %1$d elementos que contiene se ocultarán de la biblioteca de Lumen y de las aplicaciones que utilizan el índice multimedia de Android, como Google Fotos. Los administradores de archivos y las galerías que acceden directamente al almacenamiento aún podrán verlos. Estarán en Colecciones → Ocultos.</item>
-        <item quantity="other">Todos los %1$d elementos que contiene se ocultarán de la biblioteca de Lumen y de las aplicaciones que utilizan el índice multimedia de Android, como Google Fotos. Los administradores de archivos y las galerías que acceden directamente al almacenamiento aún podrán verlos. Estarán en Colecciones → Ocultos.</item>
+        <item quantity="one">Todos los %1$d elementos que contiene se ocultarán de la biblioteca de VEIL y de las aplicaciones que utilizan el índice multimedia de Android, como Google Fotos. Los administradores de archivos y las galerías que acceden directamente al almacenamiento aún podrán verlos. Estarán en Colecciones → Ocultos.</item>
+        <item quantity="many">Todos los %1$d elementos que contiene se ocultarán de la biblioteca de VEIL y de las aplicaciones que utilizan el índice multimedia de Android, como Google Fotos. Los administradores de archivos y las galerías que acceden directamente al almacenamiento aún podrán verlos. Estarán en Colecciones → Ocultos.</item>
+        <item quantity="other">Todos los %1$d elementos que contiene se ocultarán de la biblioteca de VEIL y de las aplicaciones que utilizan el índice multimedia de Android, como Google Fotos. Los administradores de archivos y las galerías que acceden directamente al almacenamiento aún podrán verlos. Estarán en Colecciones → Ocultos.</item>
     </plurals>
     <plurals name="main_hide_folders_message">
-        <item quantity="one">Todos los %1$d elementos que contienen se ocultarán de la biblioteca de Lumen y de las aplicaciones que utilizan el índice multimedia de Android, como Google Fotos. Los administradores de archivos y las aplicaciones de galería que acceden directamente al almacenamiento aún podrán verlos. Estarán en Colecciones → Ocultos.</item>
-        <item quantity="many">Todos los %1$d elementos que contienen se ocultarán de la biblioteca de Lumen y de las aplicaciones que utilizan el índice multimedia de Android, como Google Fotos. Los administradores de archivos y las aplicaciones de galería que acceden directamente al almacenamiento aún podrán verlos. Estarán en Colecciones → Ocultos.</item>
-        <item quantity="other">Todos los %1$d elementos que contienen se ocultarán de la biblioteca de Lumen y de las aplicaciones que utilizan el índice multimedia de Android, como Google Fotos. Los administradores de archivos y las aplicaciones de galería que acceden directamente al almacenamiento aún podrán verlos. Estarán en Colecciones → Ocultos.</item>
+        <item quantity="one">Todos los %1$d elementos que contienen se ocultarán de la biblioteca de VEIL y de las aplicaciones que utilizan el índice multimedia de Android, como Google Fotos. Los administradores de archivos y las aplicaciones de galería que acceden directamente al almacenamiento aún podrán verlos. Estarán en Colecciones → Ocultos.</item>
+        <item quantity="many">Todos los %1$d elementos que contienen se ocultarán de la biblioteca de VEIL y de las aplicaciones que utilizan el índice multimedia de Android, como Google Fotos. Los administradores de archivos y las aplicaciones de galería que acceden directamente al almacenamiento aún podrán verlos. Estarán en Colecciones → Ocultos.</item>
+        <item quantity="other">Todos los %1$d elementos que contienen se ocultarán de la biblioteca de VEIL y de las aplicaciones que utilizan el índice multimedia de Android, como Google Fotos. Los administradores de archivos y las aplicaciones de galería que acceden directamente al almacenamiento aún podrán verlos. Estarán en Colecciones → Ocultos.</item>
     </plurals>
-    <string name="main_vault_wrong_lock">Esta bóveda se creó con un bloqueo de Lumen diferente. Introduce ese bloqueo para abrirla</string>
+    <string name="main_vault_wrong_lock">Esta bóveda se creó con un bloqueo de VEIL diferente. Introduce ese bloqueo para abrirla</string>
     <string name="main_vault_partial_encrypt">Se cifraron %1$d elementos; no se pudieron cifrar %2$d y permanecieron sin cambios</string>
     <string name="main_vault_partial_decrypt">Se descifraron %1$d elementos; no se pudieron descifrar %2$d y permanecieron sin cambios</string>
     <string name="main_encrypt_hidden_on">El cifrado de elementos ocultos está activado</string>
@@ -233,14 +233,14 @@
     <string name="main_merge_people_message_named">Las fotos de %1$s y %2$s se mostrarán como una sola persona, con el nombre %3$s.</string>
     <string name="main_merge_people_message">Las fotos de %1$s y %2$s se mostrarán como una sola persona.</string>
     <string name="main_biometrics_missing">Primero, añade una huella dactilar o configura el reconocimiento facial en los ajustes de tu teléfono</string>
-    <string name="main_lock_needed_for_encrypt">Primero, configura un bloqueo de Lumen (Privacidad → Configurar bloqueo de Lumen)</string>
+    <string name="main_lock_needed_for_encrypt">Primero, configura un bloqueo de VEIL (Privacidad → Configurar bloqueo de VEIL)</string>
     <string name="main_encrypt_hidden_title">¿Cifrar elementos ocultos?</string>
     <plurals name="main_encrypt_hidden_message_count">
-        <item quantity="one">Los %1$d elementos ocultos se trasladarán a una bóveda cifrada a la que ninguna otra aplicación ni administrador de archivos podrá acceder (las carpetas excluidas permanecerán sin cambios). La bóveda permanecerá en tu almacenamiento, por lo que seguirá allí aunque desinstales Lumen; podrás volver a abrirla con tu bloqueo de Lumen.\n\nSi desinstalas Lumen y olvidas tu bloqueo, nadie podrá recuperar estos archivos. Una contraseña es más segura que un PIN corto.</item>
-        <item quantity="many">Los %1$d elementos ocultos se trasladarán a una bóveda cifrada a la que ninguna otra aplicación ni administrador de archivos podrá acceder (las carpetas excluidas permanecerán sin cambios). La bóveda permanecerá en tu almacenamiento, por lo que seguirá allí aunque desinstales Lumen; podrás volver a abrirla con tu bloqueo de Lumen.\n\nSi desinstalas Lumen y olvidas tu bloqueo, nadie podrá recuperar estos archivos. Una contraseña es más segura que un PIN corto.</item>
-        <item quantity="other">Los %1$d elementos ocultos se trasladarán a una bóveda cifrada a la que ninguna otra aplicación ni administrador de archivos podrá acceder (las carpetas excluidas permanecerán sin cambios). La bóveda permanecerá en tu almacenamiento, por lo que seguirá allí aunque desinstales Lumen; podrás volver a abrirla con tu bloqueo de Lumen.\n\nSi desinstalas Lumen y olvidas tu bloqueo, nadie podrá recuperar estos archivos. Una contraseña es más segura que un PIN corto.</item>
+        <item quantity="one">Los %1$d elementos ocultos se trasladarán a una bóveda cifrada a la que ninguna otra aplicación ni administrador de archivos podrá acceder (las carpetas excluidas permanecerán sin cambios). La bóveda permanecerá en tu almacenamiento, por lo que seguirá allí aunque desinstales VEIL; podrás volver a abrirla con tu bloqueo de VEIL.\n\nSi desinstalas VEIL y olvidas tu bloqueo, nadie podrá recuperar estos archivos. Una contraseña es más segura que un PIN corto.</item>
+        <item quantity="many">Los %1$d elementos ocultos se trasladarán a una bóveda cifrada a la que ninguna otra aplicación ni administrador de archivos podrá acceder (las carpetas excluidas permanecerán sin cambios). La bóveda permanecerá en tu almacenamiento, por lo que seguirá allí aunque desinstales VEIL; podrás volver a abrirla con tu bloqueo de VEIL.\n\nSi desinstalas VEIL y olvidas tu bloqueo, nadie podrá recuperar estos archivos. Una contraseña es más segura que un PIN corto.</item>
+        <item quantity="other">Los %1$d elementos ocultos se trasladarán a una bóveda cifrada a la que ninguna otra aplicación ni administrador de archivos podrá acceder (las carpetas excluidas permanecerán sin cambios). La bóveda permanecerá en tu almacenamiento, por lo que seguirá allí aunque desinstales VEIL; podrás volver a abrirla con tu bloqueo de VEIL.\n\nSi desinstalas VEIL y olvidas tu bloqueo, nadie podrá recuperar estos archivos. Una contraseña es más segura que un PIN corto.</item>
     </plurals>
-    <string name="main_encrypt_hidden_message_all">Todo el contenido de Ocultos se trasladará a una bóveda cifrada a la que ninguna otra aplicación ni administrador de archivos podrá acceder (las carpetas excluidas permanecerán sin cambios). La bóveda permanecerá en tu almacenamiento, por lo que seguirá allí aunque desinstales Lumen; podrás volver a abrirla con tu bloqueo de Lumen.\n\nSi desinstalas Lumen y olvidas tu bloqueo, nadie podrá recuperar estos archivos. Una contraseña es más segura que un PIN corto.</string>
+    <string name="main_encrypt_hidden_message_all">Todo el contenido de Ocultos se trasladará a una bóveda cifrada a la que ninguna otra aplicación ni administrador de archivos podrá acceder (las carpetas excluidas permanecerán sin cambios). La bóveda permanecerá en tu almacenamiento, por lo que seguirá allí aunque desinstales VEIL; podrás volver a abrirla con tu bloqueo de VEIL.\n\nSi desinstalas VEIL y olvidas tu bloqueo, nadie podrá recuperar estos archivos. Una contraseña es más segura que un PIN corto.</string>
     <string name="main_encrypt">Cifrar</string>
     <string name="main_decrypt_hidden_title">¿Dejar de cifrar los elementos ocultos?</string>
     <string name="main_decrypt_hidden_message">Todo el contenido de la bóveda se descifrará y volverá a su ubicación original, oculto de la forma habitual: no aparecerá en tu biblioteca, pero los administradores de archivos y algunas aplicaciones de galería podrán verlo.</string>
@@ -312,7 +312,7 @@
     <string name="main_move_to_album">Mover al Álbum</string>
     <string name="main_copy_to_album">Copiar al Álbum</string>
     <string name="main_app_lock_on">Bloqueo de la Aplicación Activado</string>
-    <string name="main_lock_changed">Bloqueo de Lumen cambiado</string>
+    <string name="main_lock_changed">Bloqueo de VEIL cambiado</string>
     <string name="main_hf_token_title">Token de Hugging Face</string>
     <string name="main_renamed_to">Renombrado a %1$s</string>
     <string name="main_rename_failed">No se pudo renombrar: es posible que ese nombre ya esté en uso</string>

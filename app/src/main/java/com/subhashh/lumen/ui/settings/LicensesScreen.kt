@@ -25,6 +25,7 @@ import com.subhashh.lumen.R
 private data class Credit(val name: String, val by: String, val license: String, @StringRes val usedFor: Int, val url: String)
 
 private val Credits = listOf(
+    Credit("rclone", "Nick Craig-Wood & contributors", "MIT", R.string.licenses_used_rclone, "https://rclone.org"),
     Credit("Backdrop", "Kyant0", "Apache 2.0", R.string.licenses_used_backdrop, "https://github.com/Kyant0/backdrop"),
     Credit(
         "liquid_glass_easy",

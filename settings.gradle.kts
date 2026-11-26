@@ -24,6 +24,8 @@ if (file("../lumen-ai/settings.gradle.kts").exists()) {
     }
 }
 
-rootProject.name = "Lumen"
+rootProject.name = "VEIL"
 include(":app")
 include(":baselineprofile")
+include(":librclone")
+include(":cloud")

@@ -201,6 +201,7 @@ fun SettingsScreen(
     onOpenCategory: (SettingsCategory, highlight: String?) -> Unit,
     contentPadding: PaddingValues,
     onOpenLicenses: () -> Unit,
+    onOpenCloudPoc: () -> Unit = {},
     onOpenExcluded: () -> Unit,
     onOpenHidden: () -> Unit,
     hiddenLockSet: Boolean,
@@ -322,9 +323,9 @@ fun SettingsScreen(
                     SettingsCategory.SmartSearch ->
                         SmartSearchGroup(prefs, refresh + hfTokenVersion, onConfirm, onEnterHfToken, highlight)
                     SettingsCategory.Permissions -> PermissionsPage(status, highlight)
-                    SettingsCategory.Backup -> BackupPage(highlight, onExport, onImport, onImportFavorites)
+                    SettingsCategory.Backup -> BackupPage(highlight, onExport, onImport, onImportFavorites, onOpenCloudPoc)
                     SettingsCategory.About -> AboutPage(prefs, highlight, onOpenLicenses, onConfirm)
-                    SettingsCategory.Developer -> DeveloperPage(prefs, highlight, onConfirm)
+                    SettingsCategory.Developer -> DeveloperPage(prefs, highlight, onOpenCloudPoc, onConfirm)
                 }
             }
         }
@@ -932,7 +933,24 @@ private fun ColumnScope.PermissionsPage(status: PermissionStatus, highlight: Str
 }
 
 @Composable
-private fun ColumnScope.BackupPage(highlight: String?, onExport: () -> Unit, onImport: () -> Unit, onImportFavorites: () -> Unit) {
+private fun ColumnScope.BackupPage(
+    highlight: String?,
+    onExport: () -> Unit,
+    onImport: () -> Unit,
+    onImportFavorites: () -> Unit,
+    onOpenCloudPoc: () -> Unit,
+) {
+    Group("Cloud Backup (Phase 1 PoC)", footer = "Run Phase 1 librclone, ContentResolver streaming & Drime verification tests.") {
+        Anchor("cloud-poc", highlight) {
+            SettingsRow(
+                title = "Cloud Engine PoC (Phase 1)",
+                subtitle = "Test librclone, FD/HTTP stream, cancel & Drime",
+                onClick = onOpenCloudPoc,
+                icon = LumenIcons.Shield,
+                iconColor = Teal,
+            )
+        }
+    }
     Group(stringResource(R.string.settings_group_lumen_backup), footer = stringResource(R.string.settings_backup_footer)) {
         Anchor("export", highlight) {
             SettingsRow(
@@ -988,20 +1006,10 @@ private fun ColumnScope.AboutPage(
         Anchor("github", highlight) {
             SettingsRow(
                 title = stringResource(R.string.settings_github),
-                value = "subhashhhhhh/Lumen",
+                value = "SatyamxAI/VEIL-Photos",
                 onClick = { open(RepoUrl) },
                 icon = LumenIcons.Code,
                 iconColor = Gray,
-            )
-        }
-        Divider()
-        Anchor("discord", highlight) {
-            SettingsRow(
-                title = stringResource(R.string.settings_discord),
-                value = stringResource(R.string.settings_discord_value),
-                onClick = { open(com.subhashh.lumen.ui.components.DiscordUrl) },
-                icon = LumenIcons.Chat,
-                iconColor = Indigo,
             )
         }
         Divider()
@@ -1015,7 +1023,6 @@ private fun ColumnScope.AboutPage(
         }
     }
     Group(stringResource(R.string.settings_group_language), footer = stringResource(R.string.settings_language_footer)) {
-        // Android's own per-app language screen, from Android 13; before it Lumen follows the phone.
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
             Anchor("language", highlight) {
                 SettingsRow(
@@ -1033,18 +1040,9 @@ private fun ColumnScope.AboutPage(
                     iconColor = Blue,
                 )
             }
-            Divider()
-        }
-        Anchor("translate", highlight) {
-            SettingsRow(
-                title = stringResource(R.string.settings_translate),
-                onClick = { open(TranslateUrl) },
-                icon = LumenIcons.Translate,
-                iconColor = Green,
-            )
         }
     }
-    Group("Lumen") {
+    Group("VEIL") {
         Anchor("licenses", highlight) {
             SettingsRow(
                 title = stringResource(R.string.settings_licenses),
@@ -1076,7 +1074,6 @@ private fun ColumnScope.AboutPage(
             )
         }
         Divider()
-        // The chip as Android reports it, and whether Lumen has NPU models for it: for bug reports.
         val chip = remember {
             val reported = if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.S) android.os.Build.SOC_MODEL else android.os.Build.HARDWARE
             if (com.subhashh.lumen.ai.Models.npuChip(context) != null) context.getString(R.string.settings_chip_npu, reported) else reported
@@ -1091,7 +1088,6 @@ private fun ColumnScope.AboutPage(
     }
 }
 
-/** Lumen's icon, name and version, and who made it (their name opens their GitHub). */
 @Composable
 private fun AboutHeader(version: String, onDeveloper: () -> Unit) {
     val colors = groupColors()
@@ -1102,10 +1098,10 @@ private fun AboutHeader(version: String, onDeveloper: () -> Unit) {
     ) {
         com.subhashh.lumen.ui.components.AppIcon(96.dp)
         Spacer(Modifier.height(14.dp))
-        Text("Lumen", fontSize = 28.sp, fontWeight = if (Lumen.material) FontWeight.Medium else FontWeight.Bold, color = colors.text)
+        Text("VEIL", fontSize = 28.sp, fontWeight = if (Lumen.material) FontWeight.Medium else FontWeight.Bold, color = colors.text)
         Text(stringResource(R.string.settings_version_value, version), fontSize = 15.sp, color = colors.secondary)
         Spacer(Modifier.height(10.dp))
-        val developerName = "Subhash Gottumukkala"
+        val developerName = "SatyamxAI"
         val madeBy = stringResource(R.string.settings_made_by, developerName)
         val nameStart = madeBy.indexOf(developerName).coerceAtLeast(0)
         Text(
@@ -1121,12 +1117,25 @@ private fun AboutHeader(version: String, onDeveloper: () -> Unit) {
     }
 }
 
-private const val DeveloperUrl = "https://github.com/subhashhhhhh"
-private const val RepoUrl = "https://github.com/subhashhhhhh/Lumen"
-private const val TranslateUrl = "https://hosted.weblate.org/engage/lumen/"
+private const val DeveloperUrl = "https://github.com/SatyamxAI"
+private const val RepoUrl = "https://github.com/SatyamxAI/VEIL-Photos"
 
 @Composable
-private fun ColumnScope.DeveloperPage(prefs: LumenPrefs, highlight: String?, onConfirm: (Confirmation) -> Unit) {
+private fun ColumnScope.DeveloperPage(
+    prefs: LumenPrefs,
+    highlight: String?,
+    onOpenCloudPoc: () -> Unit,
+    onConfirm: (Confirmation) -> Unit,
+) {
+    Group("Phase 1 Cloud Verification") {
+        SettingsRow(
+            title = "Cloud Engine PoC (Phase 1)",
+            subtitle = "Test librclone, FD/HTTP stream, cancel & Drime",
+            onClick = onOpenCloudPoc,
+            icon = LumenIcons.Shield,
+            iconColor = Teal,
+        )
+    }
     var details by remember { mutableStateOf(prefs.searchDetails) }
     var shown by remember { mutableStateOf(prefs.developerOptions) }
     Group(

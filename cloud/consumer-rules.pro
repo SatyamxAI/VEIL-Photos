@@ -1,0 +1,2 @@
+-keep class org.veil.rclone.** { *; }
+-keep class go.** { *; }

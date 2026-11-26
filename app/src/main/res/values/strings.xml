@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  Lumen's English text. Translations live in values-<language>/strings.xml and are edited on
+  VEIL's English text. Translations live in values-<language>/strings.xml and are edited on
   Weblate; keep placeholders (%1$s, %2$d) and plural forms as they are.
 -->
 <resources>
-    <string name="app_name" translatable="false">Lumen</string>
+    <string name="app_name" translatable="false">VEIL</string>
 
     <!-- ===== Words used across many screens ===== -->
     <string name="common_cancel">Cancel</string>
@@ -129,7 +129,7 @@
     <string name="main_view_mosaic">Mosaic</string>
 
     <!-- App lock and picker -->
-    <string name="main_unlock_lumen">Unlock Lumen</string>
+    <string name="main_unlock_VEIL">Unlock VEIL</string>
     <string name="main_pick_choose_photos">Choose Photos</string>
     <string name="main_pick_choose_a_photo">Choose a Photo</string>
     <string name="main_pick_choose_videos">Choose Videos</string>
@@ -150,12 +150,12 @@
     <string name="main_favorites_import_found">Found %1$d of %2$d; marking %3$d as favorites</string>
     <string name="main_settings_exported">Settings exported</string>
     <string name="main_backup_save_failed">Couldn\'t save the backup</string>
-    <string name="main_backup_bad_file">That isn\'t a Lumen backup</string>
+    <string name="main_backup_bad_file">That isn\'t a VEIL backup</string>
     <string name="main_settings_restored">Settings restored</string>
 
     <!-- Main scaffold: hiding and unhiding -->
     <string name="main_all_files_title">Hiding needs All files access</string>
-    <string name="main_all_files_message">Android\'s media index skips hidden photos on purpose, so Lumen has to work with storage directly to hide and show them. Nothing ever leaves your phone.</string>
+    <string name="main_all_files_message">Android\'s media index skips hidden photos on purpose, so VEIL has to work with storage directly to hide and show them. Nothing ever leaves your phone.</string>
     <string name="main_open_settings">Open Settings</string>
     <string name="main_reset_lock_title">Reset Hidden lock?</string>
     <string name="main_reset_lock_message">Your phone has no screen lock, so anyone holding it could do this. Hidden photos stay hidden; you\'ll set a new lock next.</string>
@@ -170,8 +170,8 @@
         <item quantity="other">Unhide %1$d folders?</item>
     </plurals>
     <plurals name="main_unhide_folders_message">
-        <item quantity="one">These are hidden as whole folders, so all %1$d items in them show up again in Lumen\'s library and in other gallery apps.</item>
-        <item quantity="other">These are hidden as whole folders, so all %1$d items in them show up again in Lumen\'s library and in other gallery apps.</item>
+        <item quantity="one">These are hidden as whole folders, so all %1$d items in them show up again in VEIL\'s library and in other gallery apps.</item>
+        <item quantity="other">These are hidden as whole folders, so all %1$d items in them show up again in VEIL\'s library and in other gallery apps.</item>
     </plurals>
     <string name="main_hidden_encrypted_find">Hidden and encrypted. Find it in Collections → Hidden</string>
     <string name="main_hidden_find">Hidden. Find it in Collections → Hidden</string>
@@ -184,24 +184,24 @@
         <item quantity="other">Hide %1$d folders?</item>
     </plurals>
     <plurals name="main_hide_folder_encrypt_message">
-        <item quantity="one">All %1$d items in it will be encrypted into Lumen\'s vault: no other app can see them. They\'ll be in Collections → Hidden.</item>
-        <item quantity="other">All %1$d items in it will be encrypted into Lumen\'s vault: no other app can see them. They\'ll be in Collections → Hidden.</item>
+        <item quantity="one">All %1$d items in it will be encrypted into VEIL\'s vault: no other app can see them. They\'ll be in Collections → Hidden.</item>
+        <item quantity="other">All %1$d items in it will be encrypted into VEIL\'s vault: no other app can see them. They\'ll be in Collections → Hidden.</item>
     </plurals>
     <plurals name="main_hide_folders_encrypt_message">
-        <item quantity="one">All %1$d items in them will be encrypted into Lumen\'s vault: no other app can see them. They\'ll be in Collections → Hidden.</item>
-        <item quantity="other">All %1$d items in them will be encrypted into Lumen\'s vault: no other app can see them. They\'ll be in Collections → Hidden.</item>
+        <item quantity="one">All %1$d items in them will be encrypted into VEIL\'s vault: no other app can see them. They\'ll be in Collections → Hidden.</item>
+        <item quantity="other">All %1$d items in them will be encrypted into VEIL\'s vault: no other app can see them. They\'ll be in Collections → Hidden.</item>
     </plurals>
     <plurals name="main_hide_folder_message">
-        <item quantity="one">All %1$d items in it will be hidden from Lumen\'s library and from apps that use Android\'s media index, like Google Photos. File managers, and galleries that look at storage directly, can still see them. They\'ll be in Collections → Hidden.</item>
-        <item quantity="other">All %1$d items in it will be hidden from Lumen\'s library and from apps that use Android\'s media index, like Google Photos. File managers, and galleries that look at storage directly, can still see them. They\'ll be in Collections → Hidden.</item>
+        <item quantity="one">All %1$d items in it will be hidden from VEIL\'s library and from apps that use Android\'s media index, like Google Photos. File managers, and galleries that look at storage directly, can still see them. They\'ll be in Collections → Hidden.</item>
+        <item quantity="other">All %1$d items in it will be hidden from VEIL\'s library and from apps that use Android\'s media index, like Google Photos. File managers, and galleries that look at storage directly, can still see them. They\'ll be in Collections → Hidden.</item>
     </plurals>
     <plurals name="main_hide_folders_message">
-        <item quantity="one">All %1$d items in them will be hidden from Lumen\'s library and from apps that use Android\'s media index, like Google Photos. File managers, and galleries that look at storage directly, can still see them. They\'ll be in Collections → Hidden.</item>
-        <item quantity="other">All %1$d items in them will be hidden from Lumen\'s library and from apps that use Android\'s media index, like Google Photos. File managers, and galleries that look at storage directly, can still see them. They\'ll be in Collections → Hidden.</item>
+        <item quantity="one">All %1$d items in them will be hidden from VEIL\'s library and from apps that use Android\'s media index, like Google Photos. File managers, and galleries that look at storage directly, can still see them. They\'ll be in Collections → Hidden.</item>
+        <item quantity="other">All %1$d items in them will be hidden from VEIL\'s library and from apps that use Android\'s media index, like Google Photos. File managers, and galleries that look at storage directly, can still see them. They\'ll be in Collections → Hidden.</item>
     </plurals>
 
     <!-- Main scaffold: Encrypt Hidden -->
-    <string name="main_vault_wrong_lock">This vault was made with a different Lumen lock; enter that one to open it</string>
+    <string name="main_vault_wrong_lock">This vault was made with a different VEIL lock; enter that one to open it</string>
     <string name="main_vault_partial_encrypt">%1$d done, %2$d couldn\'t be encrypted and stayed as they were</string>
     <string name="main_vault_partial_decrypt">%1$d done, %2$d couldn\'t be decrypted and stayed as they were</string>
     <string name="main_encrypt_hidden_on">Encrypt Hidden is on</string>
@@ -251,13 +251,13 @@
 
     <!-- Main scaffold: settings actions -->
     <string name="main_biometrics_missing">Add a fingerprint or face in your phone\'s settings first</string>
-    <string name="main_lock_needed_for_encrypt">Set up a Lumen lock first (Privacy → Set Up Lumen Lock)</string>
+    <string name="main_lock_needed_for_encrypt">Set up a VEIL lock first (Privacy → Set Up VEIL Lock)</string>
     <string name="main_encrypt_hidden_title">Encrypt Hidden?</string>
     <plurals name="main_encrypt_hidden_message_count">
-        <item quantity="one">%1$d hidden items move into an encrypted vault that no other app or file manager can read (excluded folders stay as they are). It stays on your storage, so it survives uninstalling Lumen; your Lumen lock opens it again.\n\nIf you uninstall Lumen and forget your lock, these files can\'t be recovered by anyone. A password is safer than a short PIN.</item>
-        <item quantity="other">%1$d hidden items move into an encrypted vault that no other app or file manager can read (excluded folders stay as they are). It stays on your storage, so it survives uninstalling Lumen; your Lumen lock opens it again.\n\nIf you uninstall Lumen and forget your lock, these files can\'t be recovered by anyone. A password is safer than a short PIN.</item>
+        <item quantity="one">%1$d hidden items move into an encrypted vault that no other app or file manager can read (excluded folders stay as they are). It stays on your storage, so it survives uninstalling VEIL; your VEIL lock opens it again.\n\nIf you uninstall VEIL and forget your lock, these files can\'t be recovered by anyone. A password is safer than a short PIN.</item>
+        <item quantity="other">%1$d hidden items move into an encrypted vault that no other app or file manager can read (excluded folders stay as they are). It stays on your storage, so it survives uninstalling VEIL; your VEIL lock opens it again.\n\nIf you uninstall VEIL and forget your lock, these files can\'t be recovered by anyone. A password is safer than a short PIN.</item>
     </plurals>
-    <string name="main_encrypt_hidden_message_all">Everything in Hidden moves into an encrypted vault that no other app or file manager can read (excluded folders stay as they are). It stays on your storage, so it survives uninstalling Lumen; your Lumen lock opens it again.\n\nIf you uninstall Lumen and forget your lock, these files can\'t be recovered by anyone. A password is safer than a short PIN.</string>
+    <string name="main_encrypt_hidden_message_all">Everything in Hidden moves into an encrypted vault that no other app or file manager can read (excluded folders stay as they are). It stays on your storage, so it survives uninstalling VEIL; your VEIL lock opens it again.\n\nIf you uninstall VEIL and forget your lock, these files can\'t be recovered by anyone. A password is safer than a short PIN.</string>
     <string name="main_encrypt">Encrypt</string>
     <string name="main_decrypt_hidden_title">Stop encrypting Hidden?</string>
     <string name="main_decrypt_hidden_message">Everything in the vault is decrypted back to where it was, hidden the usual way: out of your library, but visible to file managers and some galleries.</string>
@@ -335,7 +335,7 @@
 
     <!-- Main scaffold: lock, dialogs -->
     <string name="main_app_lock_on">App Lock is on</string>
-    <string name="main_lock_changed">Lumen lock changed</string>
+    <string name="main_lock_changed">VEIL lock changed</string>
     <string name="main_hf_token_title">Hugging Face Token</string>
     <string name="main_renamed_to">Renamed to %1$s</string>
     <string name="main_rename_failed">Couldn\'t rename: that name may already be taken</string>
@@ -418,7 +418,7 @@
     </plurals>
 
     <!-- Permission screen -->
-    <string name="main_permission_message">Lumen needs access to your photos and videos. Everything stays on this device.</string>
+    <string name="main_permission_message">VEIL needs access to your photos and videos. Everything stays on this device.</string>
     <string name="main_allow_access">Allow access</string>
 
     <!-- Search Details sections -->
@@ -444,25 +444,25 @@
     <string name="settings_summary_photos_videos">The viewer, videos, maps and slideshows</string>
     <string name="settings_summary_privacy">Hidden, App Lock and encryption</string>
     <string name="settings_summary_smart_features">Search, faces, text, subtitles and cutout</string>
-    <string name="settings_summary_permissions">What Lumen may use on this phone</string>
+    <string name="settings_summary_permissions">What VEIL may use on this phone</string>
     <string name="settings_summary_backup">Save or bring back settings and favourites</string>
     <string name="settings_summary_about">Version, updates, language and licences</string>
-    <string name="settings_summary_developer">Tools for testing Lumen</string>
+    <string name="settings_summary_developer">Tools for testing VEIL</string>
 
     <!-- Settings: main page -->
     <string name="settings_search_hint">Search settings</string>
     <string name="settings_clear">Clear</string>
     <string name="settings_no_match">No settings match “%1$s”.</string>
     <string name="settings_results">Results</string>
-    <string name="settings_update_available">Lumen %1$s Is Available</string>
-    <string name="main_update_message">A new version of Lumen is ready to download.</string>
+    <string name="settings_update_available">VEIL %1$s Is Available</string>
+    <string name="main_update_message">A new version of VEIL is ready to download.</string>
     <string name="main_update_view">View Update</string>
     <string name="main_update_later">Later</string>
-    <string name="main_discord_title">Join the Lumen Discord</string>
+    <string name="main_discord_title">Join the VEIL Discord</string>
     <string name="main_discord_message">Get help, hear about updates first, and tell us what to build next. Testers for every kind of phone are welcome.</string>
     <string name="main_discord_join">Join</string>
-    <string name="main_star_title">Enjoying Lumen?</string>
-    <string name="main_star_message">Lumen is free, and one person makes it. A star on GitHub helps more people find it.</string>
+    <string name="main_star_title">Enjoying VEIL?</string>
+    <string name="main_star_message">VEIL is free, and one person makes it. A star on GitHub helps more people find it.</string>
     <string name="main_star_confirm">Star on GitHub</string>
     <string name="main_star_later">Not Now</string>
     <string name="settings_app_lock_on">App Lock On</string>
@@ -519,7 +519,7 @@
     <string name="settings_kw_slide_transition">slideshow fade slide</string>
     <string name="settings_kw_slide_shuffle">slideshow random order</string>
     <string name="settings_kw_slide_repeat">slideshow loop</string>
-    <string name="settings_kw_lumen_lock">pin pattern password change set up passcode</string>
+    <string name="settings_kw_VEIL_lock">pin pattern password change set up passcode</string>
     <string name="settings_kw_biometrics">biometric unlock fingerprint face</string>
     <string name="settings_kw_app_lock">lock app open protect</string>
     <string name="settings_kw_lock_after">timeout minutes app lock</string>
@@ -565,19 +565,19 @@
     <string name="settings_reduce_motion_subtitle">No flying photos, springs or bounces</string>
     <string name="settings_group_style">Style</string>
     <string name="settings_style">Style</string>
-    <string name="settings_style_footer">Lumen is the app\'s own look. Material 3 Expressive is Android\'s: its own pages, icons and motion, your colours, and the newest photos first. Liquid Glass belongs to Lumen\'s look.</string>
+    <string name="settings_style_footer">VEIL is the app\'s own look. Material 3 Expressive is Android\'s: its own pages, icons and motion, your colours, and the newest photos first. Liquid Glass belongs to VEIL\'s look.</string>
     <string name="settings_group_colour">Colour</string>
     <string name="settings_colour_footer">Colour is what Material builds its whole scheme from: your wallpaper\'s, one of these, or one you mix. Palette sets how far the other colours stray from it. Pure Black makes the dark theme\'s backgrounds black, which saves power on OLED screens.</string>
     <string name="settings_accent">Colour</string>
     <string name="settings_accent_wallpaper">Wallpaper</string>
-    <string name="settings_accent_default">Lumen blue</string>
+    <string name="settings_accent_default">VEIL blue</string>
     <string name="settings_accent_custom">Custom</string>
     <string name="settings_accent_hue">Hue</string>
     <string name="settings_palette">Palette</string>
     <string name="settings_pure_black">Pure Black</string>
     <string name="settings_pure_black_subtitle">Black backgrounds in the dark theme</string>
     <string name="settings_app_icon">App Icon</string>
-    <string name="settings_app_icon_footer">The icon changes when you leave Lumen, and the Home screen can take a few seconds to show it. Some launchers drop Lumen\'s Home screen shortcut when its icon changes; add it again from the app list.</string>
+    <string name="settings_app_icon_footer">The icon changes when you leave VEIL, and the Home screen can take a few seconds to show it. Some launchers drop VEIL\'s Home screen shortcut when its icon changes; add it again from the app list.</string>
     <!-- Names of the app icons. First Light and Bloom are the two designs; the rest are their colours. -->
     <string name="app_icon_first_light">First Light</string>
     <string name="app_icon_dusk">Dusk</string>
@@ -603,7 +603,7 @@
     <string name="settings_curved_edge_subtitle">Keep the fast-scroll handle off the curve, where touches are ignored</string>
     <string name="settings_group_folders">Folders</string>
     <string name="settings_excluded_folders">Excluded Folders</string>
-    <string name="settings_excluded_folders_subtitle">Folders Lumen ignores</string>
+    <string name="settings_excluded_folders_subtitle">Folders VEIL ignores</string>
     <string name="settings_none">None</string>
 
     <!-- Settings: Photos & Videos -->
@@ -615,7 +615,7 @@
     <string name="settings_film_strip">Film Strip</string>
     <string name="settings_swipe_up_details">Swipe Up for Details</string>
     <string name="settings_group_location">Location</string>
-    <string name="settings_maps_footer">Shows where photos were taken on a map in their details. Map tiles download from OpenFreeMap (OpenStreetMap data): it sees which area is shown, nothing else. Off: the place name and coordinates only, and Lumen doesn\'t contact it.</string>
+    <string name="settings_maps_footer">Shows where photos were taken on a map in their details. Map tiles download from OpenFreeMap (OpenStreetMap data): it sees which area is shown, nothing else. Off: the place name and coordinates only, and VEIL doesn\'t contact it.</string>
     <string name="settings_map_style">Map Style</string>
     <string name="settings_map_style_match">Match App</string>
     <string name="settings_map_style_light">Light</string>
@@ -638,14 +638,14 @@
     <string name="settings_repeat">Repeat</string>
 
     <!-- Settings: Privacy & Security -->
-    <string name="settings_lumen_lock">Lumen Lock</string>
-    <string name="settings_lumen_lock_footer">Lumen\'s lock (PIN, pattern or password) guards Hidden, and with App Lock all of Lumen. It\'s separate from your phone\'s screen lock.</string>
-    <string name="settings_change_lumen_lock">Change Lumen Lock</string>
-    <string name="settings_set_up_lumen_lock">Set Up Lumen Lock</string>
+    <string name="settings_VEIL_lock">VEIL Lock</string>
+    <string name="settings_VEIL_lock_footer">VEIL\'s lock (PIN, pattern or password) guards Hidden, and with App Lock all of VEIL. It\'s separate from your phone\'s screen lock.</string>
+    <string name="settings_change_VEIL_lock">Change VEIL Lock</string>
+    <string name="settings_set_up_VEIL_lock">Set Up VEIL Lock</string>
     <string name="settings_biometrics">Fingerprint or Face</string>
     <string name="settings_biometrics_subtitle">Unlock faster</string>
     <string name="settings_app_lock">App Lock</string>
-    <string name="settings_app_lock_subtitle">Ask for Lumen\'s lock when opening Lumen</string>
+    <string name="settings_app_lock_subtitle">Ask for VEIL\'s lock when opening VEIL</string>
     <string name="settings_lock_after">Lock After</string>
     <string name="settings_lock_immediately">Immediately</string>
     <plurals name="settings_lock_minutes">
@@ -653,17 +653,17 @@
         <item quantity="other">%d minutes</item>
     </plurals>
     <string name="settings_hidden">Hidden</string>
-    <string name="settings_hidden_subtitle">Out of your library and most apps, locked in Lumen</string>
+    <string name="settings_hidden_subtitle">Out of your library and most apps, locked in VEIL</string>
     <string name="settings_encrypt_hidden">Encrypt Hidden</string>
     <string name="settings_encrypt_hidden_subtitle">So no other app or file manager can see them</string>
-    <string name="settings_encrypt_weak_lock">Your encrypted items are protected by your PIN or pattern. If someone copies Lumen’s vault folder off this phone, a PIN or pattern can be guessed with enough computing power. For stronger protection, use Change Lumen Lock above and choose a password.</string>
+    <string name="settings_encrypt_weak_lock">Your encrypted items are protected by your PIN or pattern. If someone copies VEIL’s vault folder off this phone, a PIN or pattern can be guessed with enough computing power. For stronger protection, use Change VEIL Lock above and choose a password.</string>
     <string name="settings_hidden_screenshots">Allow Screenshots</string>
     <string name="settings_hidden_screenshots_subtitle">Off: Hidden can’t be screenshotted or recorded, and is blank in recent apps</string>
     <string name="settings_kw_hidden_screenshots">screenshot screen recording recents secure hidden privacy</string>
 
     <!-- Settings: Permissions -->
     <string name="settings_group_android_permissions">Android Permissions</string>
-    <string name="settings_permissions_footer">Lumen works without these; they unlock the features named. Each opens Android\'s settings.</string>
+    <string name="settings_permissions_footer">VEIL works without these; they unlock the features named. Each opens Android\'s settings.</string>
     <string name="settings_media_management">Media Management</string>
     <string name="settings_media_management_subtitle">Delete and favorite without asking each time</string>
     <string name="settings_all_files">All Files Access</string>
@@ -672,27 +672,27 @@
     <string name="settings_location_in_photos_subtitle">Show where photos were taken</string>
 
     <!-- Settings: Backup & Import -->
-    <string name="settings_group_lumen_backup">Lumen Backup</string>
+    <string name="settings_group_VEIL_backup">VEIL Backup</string>
     <string name="settings_backup_footer">The Hidden lock is never included, so a backup can\'t unlock Hidden.</string>
     <string name="settings_export_row">Export Settings…</string>
     <string name="settings_export_subtitle">Settings, album arrangement and favorites</string>
     <string name="settings_import_row">Import Settings…</string>
-    <string name="settings_import_subtitle">From a Lumen backup file</string>
+    <string name="settings_import_subtitle">From a VEIL backup file</string>
     <string name="settings_group_other_apps">From Other Apps</string>
     <string name="settings_import_favorites_row">Import Favorites…</string>
     <string name="settings_import_favorites_subtitle">From Fossify Gallery (.txt) or Aves (.json)</string>
 
     <!-- Settings: About -->
     <string name="settings_group_open_source">Open Source</string>
-    <string name="settings_open_source_footer">Lumen is free and open source. Bugs and ideas are welcome on GitHub.</string>
+    <string name="settings_open_source_footer">VEIL is free and open source. Bugs and ideas are welcome on GitHub.</string>
     <string name="settings_github" translatable="false">GitHub</string>
-    <string name="settings_discord">Lumen Discord</string>
+    <string name="settings_discord">VEIL Discord</string>
     <string name="settings_discord_value">Join</string>
     <string name="settings_report_bug">Report a Bug</string>
     <string name="settings_group_language">Language</string>
-    <string name="settings_language_footer">Lumen is translated by volunteers on Weblate. Anyone can add or fix a translation.</string>
+    <string name="settings_language_footer">VEIL is translated by volunteers on Weblate. Anyone can add or fix a translation.</string>
     <string name="settings_language">Language</string>
-    <string name="settings_translate">Help Translate Lumen</string>
+    <string name="settings_translate">Help Translate VEIL</string>
     <string name="settings_licenses">Open-Source Licenses</string>
     <string name="settings_version">Version</string>
     <string name="settings_chip">Chip</string>
@@ -705,8 +705,8 @@
 
     <!-- Settings: Software Update -->
     <string name="settings_software_update">Software Update</string>
-    <string name="settings_software_update_footer">Updates come from Lumen\'s releases on GitHub. Checking only asks GitHub for the latest version; nothing about you or your photos is sent.</string>
-    <string name="settings_update_lumen_version">Lumen %1$s</string>
+    <string name="settings_software_update_footer">Updates come from VEIL\'s releases on GitHub. Checking only asks GitHub for the latest version; nothing about you or your photos is sent.</string>
+    <string name="settings_update_VEIL_version">VEIL %1$s</string>
     <string name="settings_update_check_now">Check Now</string>
     <string name="settings_update_checking">Checking…</string>
     <string name="settings_update_downloading">Downloading %1$d%%</string>
@@ -714,21 +714,21 @@
     <string name="settings_update_up_to_date">Up to Date</string>
     <string name="settings_update_no_releases">No Releases Yet</string>
     <string name="settings_update_check_failed">Couldn\'t Check</string>
-    <string name="settings_update_confirm_title">Install Lumen %1$s?</string>
+    <string name="settings_update_confirm_title">Install VEIL %1$s?</string>
     <!-- %1$.0f is the download size in megabytes -->
     <string name="settings_update_confirm_message_size">Downloads the update (%1$.0f MB) from GitHub, then Android asks to install it.</string>
     <string name="settings_update_confirm_message">Downloads the update from GitHub, then Android asks to install it.</string>
     <string name="settings_update_check_automatically">Check Automatically</string>
-    <string name="settings_update_check_automatically_subtitle">Once a day, when Lumen opens</string>
-    <string name="settings_update_allow_install">Allow Lumen to install apps, then tap Install again</string>
-    <string name="settings_update_not_signed">This update isn\'t signed like your Lumen, so it wasn\'t installed</string>
+    <string name="settings_update_check_automatically_subtitle">Once a day, when VEIL opens</string>
+    <string name="settings_update_allow_install">Allow VEIL to install apps, then tap Install again</string>
+    <string name="settings_update_not_signed">This update isn\'t signed like your VEIL, so it wasn\'t installed</string>
     <string name="settings_update_download_failed">The update couldn\'t be downloaded</string>
 
     <!-- Settings: Developer Options -->
     <string name="settings_developer_search_footer">Splits results by how they matched (names, folders and dates; people; text in photos; Smart Search), each one row until See All, with Smart Search\'s rank and score on each photo.</string>
     <string name="settings_search_details">Search Details</string>
     <string name="settings_pretend_slow">Pretend This Phone Is Slow</string>
-    <string name="settings_pretend_slow_subtitle">Shows what a phone below Lumen\'s bar sees in onboarding and Smart Features</string>
+    <string name="settings_pretend_slow_subtitle">Shows what a phone below VEIL\'s bar sees in onboarding and Smart Features</string>
     <string name="settings_group_onboarding">Onboarding</string>
     <string name="settings_onboarding_footer">Shows first launch again, from the start. Nothing is reset.</string>
     <string name="settings_show_onboarding">Show Onboarding</string>
@@ -736,7 +736,7 @@
     <string name="settings_show_developer_options">Show Developer Options</string>
 
     <!-- Settings: Excluded Folders -->
-    <string name="settings_excluded_intro">Lumen ignores these folders and everything inside them, except folders you show anyway. The files stay where they are, and other apps still see them.</string>
+    <string name="settings_excluded_intro">VEIL ignores these folders and everything inside them, except folders you show anyway. The files stay where they are, and other apps still see them.</string>
     <string name="settings_group_shown">Shown Anyway</string>
     <string name="settings_all_folders">All Folders</string>
     <string name="settings_show_anyway">Show</string>
@@ -895,7 +895,7 @@
     <string name="smart_index_faces">Find Faces</string>
     <string name="smart_step_off">Off: keeps what\'s done so far</string>
     <string name="smart_unrestricted_battery">Unrestricted Battery</string>
-    <string name="smart_unrestricted_battery_subtitle">Lets indexing keep going after you leave Lumen; otherwise Android holds it back</string>
+    <string name="smart_unrestricted_battery_subtitle">Lets indexing keep going after you leave VEIL; otherwise Android holds it back</string>
     <string name="smart_video_text_title">Text in Videos</string>
     <string name="smart_video_text_short">Short Videos</string>
     <string name="smart_video_text_short_subtitle">Up to 1 minute</string>
@@ -924,11 +924,11 @@
 
     <!-- Licenses screen -->
     <string name="licenses_title">Licenses</string>
-    <string name="licenses_intro">Lumen is free and open source under the Apache License 2.0. It\'s built on the work of these open-source projects. Tap one to visit it.</string>
+    <string name="licenses_intro">VEIL is free and open source under the Apache License 2.0. It\'s built on the work of these open-source projects. Tap one to visit it.</string>
     <string name="licenses_credits">Credits</string>
 
     <!-- What each credited project is used for -->
-    <string name="licenses_used_backdrop">The liquid glass you see everywhere in Lumen</string>
+    <string name="licenses_used_backdrop">The liquid glass you see everywhere in VEIL</string>
     <string name="licenses_used_liquid_glass_easy">The motion of the glass selection pill in the tab bar</string>
     <string name="licenses_used_telephoto">Zooming and tiled loading of large photos</string>
     <string name="licenses_used_coil">Image loading</string>
@@ -981,13 +981,13 @@
     <string name="licenses_used_geonames">Offline place names for photo locations</string>
     <string name="licenses_used_siglip">Smart Search, Accurate: the model that understands what\'s in photos</string>
     <string name="licenses_used_openclip">Smart Search, Fast</string>
-    <string name="licenses_used_immich">The ONNX exports Lumen\'s search models are converted from; no Immich code is used</string>
+    <string name="licenses_used_immich">The ONNX exports VEIL\'s search models are converted from; no Immich code is used</string>
     <string name="licenses_used_ocr">Reading text in photos and videos</string>
     <string name="licenses_used_yunet">Finding faces</string>
     <string name="licenses_used_sface">Telling faces apart, to group them into people</string>
     <string name="licenses_used_whistle">Subtitles: speech to text on the phone</string>
     <string name="licenses_used_silero">Subtitles: finding where people speak</string>
-    <string name="licenses_used_onnx_runtime">Runs most of Lumen\'s models on the phone</string>
+    <string name="licenses_used_onnx_runtime">Runs most of VEIL\'s models on the phone</string>
     <string name="licenses_used_litert">Runs models on the phone\'s GPU</string>
     <string name="licenses_used_ram">The words for \"Looks like\" and search suggestions</string>
     <string name="licenses_used_maplibre">Draws the maps in photo details</string>
@@ -1132,7 +1132,7 @@
 
     <!-- ===== First setup, Hidden and the lock screen ===== -->
     <!-- Activities -->
-    <string name="app_cant_open_file">Lumen can\'t open this file.</string>
+    <string name="app_cant_open_file">VEIL can\'t open this file.</string>
 
     <!-- Appearance choices (Theme.kt) -->
     <string name="app_appearance_system">Match Phone</string>
@@ -1155,7 +1155,7 @@
     <string name="index_text">Text in photos</string>
     <string name="index_faces">Faces</string>
     <string name="index_note_done">New photos and videos are added as they arrive.</string>
-    <string name="index_note_left">Lumen works through the rest while the phone charges, or in the hours you\'ve set.</string>
+    <string name="index_note_left">VEIL works through the rest while the phone charges, or in the hours you\'ve set.</string>
     <string name="viewer_add_to">Add to</string>
     <string name="collections_view_all">View all</string>
     <string name="collections_places">Places</string>
@@ -1173,7 +1173,7 @@
         <item quantity="one">%1$,d item</item>
         <item quantity="other">%1$,d items</item>
     </plurals>
-    <string name="app_style_lumen">Lumen</string>
+    <string name="app_style_VEIL">VEIL</string>
     <string name="app_style_material">Material 3 Expressive</string>
     <string name="app_palette_tonal">Tonal</string>
     <string name="app_palette_vibrant">Vibrant</string>
@@ -1194,7 +1194,7 @@
 
     <!-- Onboarding: photo access -->
     <string name="onboarding_photos_title">Your Photos</string>
-    <string name="onboarding_photos_subtitle">Lumen shows the photos and videos already on your phone. Nothing is uploaded.</string>
+    <string name="onboarding_photos_subtitle">VEIL shows the photos and videos already on your phone. Nothing is uploaded.</string>
     <string name="onboarding_photos_videos">Photos and Videos</string>
     <string name="onboarding_photos_videos_detail">Needed to show your library</string>
     <string name="onboarding_optional">Optional</string>
@@ -1206,15 +1206,15 @@
     <string name="onboarding_media_management">Media Management</string>
     <string name="onboarding_media_management_detail">Delete and favourite without asking each time</string>
     <string name="onboarding_unrestricted_battery">Unrestricted Battery</string>
-    <string name="onboarding_unrestricted_battery_detail">Keep indexing after you leave Lumen</string>
+    <string name="onboarding_unrestricted_battery_detail">Keep indexing after you leave VEIL</string>
     <string name="onboarding_allow_access">Allow Access</string>
 
     <!-- Onboarding: appearance -->
     <string name="onboarding_look_title">Appearance</string>
-    <string name="onboarding_look_subtitle">Pick how Lumen looks. You can change it any time in Settings.</string>
+    <string name="onboarding_look_subtitle">Pick how VEIL looks. You can change it any time in Settings.</string>
     <string name="onboarding_theme">Theme</string>
     <string name="onboarding_theme_detail">Follow your phone, or always light or dark</string>
-    <string name="onboarding_style_lumen_detail">Lumen\'s own look</string>
+    <string name="onboarding_style_VEIL_detail">VEIL\'s own look</string>
     <string name="onboarding_style_material_detail">Android\'s design language, in your wallpaper\'s colours</string>
     <string name="onboarding_liquid_glass">Liquid Glass</string>
     <string name="onboarding_liquid_glass_detail">Buttons, bars and menus made of glass. Off, they\'re solid</string>
@@ -1224,7 +1224,7 @@
     <!-- Onboarding: Smart Features -->
     <string name="onboarding_smart_title">Smart Features</string>
     <!-- Shown on phones with little memory or 32-bit Android, in onboarding and in Settings → Smart Features. -->
-    <string name="device_slow_title">This phone is below what Lumen is built for</string>
+    <string name="device_slow_title">This phone is below what VEIL is built for</string>
     <string name="onboarding_slow_detail">Smart features are made for recent phones with 6 GB of memory or more. Here they would be slow and can warm the phone, so they start off. Turn on only what you want.</string>
     <string name="smart_slow_detail">Smart features can be slow here and can warm the phone. The Fast search model is much lighter than Accurate.</string>
     <string name="smart_slow_use_fast">Switch to Fast</string>
@@ -1248,7 +1248,7 @@
 
     <!-- Onboarding: when to index -->
     <string name="onboarding_schedule_title">When to Index</string>
-    <string name="onboarding_schedule_subtitle">Lumen looks through your photos once, in the background. Pick when.</string>
+    <string name="onboarding_schedule_subtitle">VEIL looks through your photos once, in the background. Pick when.</string>
     <string name="onboarding_while_charging">While Charging</string>
     <string name="onboarding_while_charging_detail">Whenever your phone is plugged in</string>
     <string name="onboarding_overnight">Overnight</string>
@@ -1322,8 +1322,8 @@
     <string name="hidden_vault_seconds_left">about %1$d s left</string>
     <string name="hidden_vault_minutes_left">about %1$d min left</string>
     <string name="hidden_vault_hours_left">about %1$d h %2$d min left</string>
-    <string name="hidden_vault_encrypt_note">Each file is checked after encrypting, before its original is removed. Keep Lumen open.</string>
-    <string name="hidden_vault_decrypt_note">Files go back exactly where they were, still hidden. Keep Lumen open.</string>
+    <string name="hidden_vault_encrypt_note">Each file is checked after encrypting, before its original is removed. Keep VEIL open.</string>
+    <string name="hidden_vault_decrypt_note">Files go back exactly where they were, still hidden. Keep VEIL open.</string>
 
     <!-- Hidden: whole sentences per lock type (see sentence() in HiddenLockScreen.kt) -->
     <string name="hidden_wrong_pin">Wrong PIN</string>
@@ -1355,7 +1355,7 @@
     <!-- Software update -->
     <string name="data_update_install_failed">The update couldn\'t be installed</string>
 
-    <!-- Settings options (LumenPrefs) -->
+    <!-- Settings options (VEILPrefs) -->
     <string name="data_hdr_match">Match Brightness</string>
     <string name="data_hdr_full">Full HDR</string>
     <string name="data_size_small">Small</string>
@@ -1415,16 +1415,16 @@
     <string name="smart_faces_quality">Recognition</string>
     <string name="smart_faces_no_npu">No compatible NPU detected. Accurate needs a supported Snapdragon NPU.</string>
     <string name="main_faces_upgrade_title">Better Face Recognition</string>
-    <string name="main_faces_upgrade_message">Your phone’s NPU can run a much more accurate face model (%1$s). Lumen downloads it on Wi-Fi and looks at your faces again: people you named stay, and the rest are grouped anew.</string>
+    <string name="main_faces_upgrade_message">Your phone’s NPU can run a much more accurate face model (%1$s). VEIL downloads it on Wi-Fi and looks at your faces again: people you named stay, and the rest are grouped anew.</string>
     <string name="main_faces_upgrade_confirm">Update</string>
     <string name="main_faces_upgrade_later">Not Now</string>
     <string name="smart_runs_on_npu">NPU · %1$s</string>
     <string name="smart_runs_on_gpu">GPU</string>
     <string name="smart_runs_on_cpu">CPU</string>
     <string name="smart_runs_on_npu_ready">The NPU version is on this phone: new photos are indexed on the NPU.</string>
-    <string name="smart_runs_on_npu_waiting">The NPU version for this phone downloads on Wi-Fi while Lumen is open.</string>
+    <string name="smart_runs_on_npu_waiting">The NPU version for this phone downloads on Wi-Fi while VEIL is open.</string>
     <string name="smart_runs_on_needs_accurate">This phone\'s NPU runs the Accurate model only.</string>
-    <string name="smart_runs_on_npu_failed">The NPU didn\'t pass Lumen\'s check, so it isn\'t used: %1$s. Lumen tries again after an update.</string>
+    <string name="smart_runs_on_npu_failed">The NPU didn\'t pass VEIL\'s check, so it isn\'t used: %1$s. VEIL tries again after an update.</string>
     <string name="settings_group_info">About %1$s</string>
     <!-- Photo Reminders (Developer Options) -->
     <string name="reminder_menu">Remind Me of This…</string>
@@ -1436,9 +1436,9 @@
     <string name="reminder_note_hint">Description</string>
     <string name="reminder_set">Set</string>
     <string name="reminder_in_past">Choose a time in the future.</string>
-    <string name="reminder_not_exact">Android may send this reminder a few minutes late. To send it on time, allow Alarms &amp; Reminders for Lumen.</string>
+    <string name="reminder_not_exact">Android may send this reminder a few minutes late. To send it on time, allow Alarms &amp; Reminders for VEIL.</string>
     <string name="reminder_saved">Reminder set for %1$s</string>
-    <string name="reminder_notifications_off">Reminder set, but Lumen can\'t show notifications. Allow them in App Info.</string>
+    <string name="reminder_notifications_off">Reminder set, but VEIL can\'t show notifications. Allow them in App Info.</string>
     <string name="reminder_photo_gone">This photo is no longer in your library.</string>
     <string name="reminder_channel">Photo reminders</string>
     <string name="reminder_channel_description">Reminders you set on photos</string>
@@ -1447,11 +1447,12 @@
         <item quantity="other">Remember these %d photos</item>
     </plurals>
     <string name="settings_photo_reminders">Photo Reminders</string>
-    <string name="settings_photo_reminders_footer">Adds Remind Me of This… to the ⋯ menu in the viewer and to the menu for selected photos. At the time you set, Lumen sends a notification with the photo and your description.</string>
+    <string name="settings_photo_reminders_footer">Adds Remind Me of This… to the ⋯ menu in the viewer and to the menu for selected photos. At the time you set, VEIL sends a notification with the photo and your description.</string>
     <string name="settings_kw_photo_reminders">remind reminder notification alarm photo developer</string>
     <string name="settings_reminders_waiting">Waiting Reminders</string>
     <string name="settings_reminders_waiting_footer">Tap a reminder to cancel it.</string>
     <string name="settings_reminder_no_note">No description</string>
     <string name="settings_reminder_cancel_title">Cancel This Reminder?</string>
     <string name="settings_reminder_cancel">Cancel Reminder</string>
+    <string name="licenses_used_rclone">Cloud storage engine and client-side Crypt encryption</string>
 </resources>

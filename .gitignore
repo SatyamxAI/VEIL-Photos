@@ -18,3 +18,5 @@ FEATURES.md
 # Native build intermediates (CMake) and Python caches
 app/.cxx/
 __pycache__/
+librclone/libs/*.aar
+phase1-go-probe.txt

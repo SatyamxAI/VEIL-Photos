@@ -123,7 +123,7 @@ class SettingsBackupTest {
     @Test
     fun unknownEntryTypesAreSkipped() {
         val json = JSONObject()
-            .put("app", "Lumen")
+            .put("app", "VEIL")
             .put("settings", JSONObject()
                 .put("grid_columns", JSONObject().put("type", "int").put("value", 2))
                 .put("future", JSONObject().put("type", "bytes").put("value", "AAAA")))
@@ -133,7 +133,7 @@ class SettingsBackupTest {
 
     @Test
     fun aBackupWithoutFavoritesHasNone() {
-        val json = JSONObject().put("app", "Lumen").put("settings", JSONObject())
+        val json = JSONObject().put("app", "VEIL").put("settings", JSONObject())
         assertEquals(emptySet<String>(), importText(json.toString())?.favoritePaths)
     }
 
@@ -149,6 +149,6 @@ class SettingsBackupTest {
         file.writeText("x".repeat(100_000)) // longer than any backup
         lumen.edit().putInt("grid_columns", 3).commit()
         assertTrue(runBlocking { SettingsBackup.export(context, emptyList(), Uri.fromFile(file)) })
-        assertEquals("Lumen", JSONObject(file.readText()).getString("app"))
+        assertEquals("VEIL", JSONObject(file.readText()).getString("app"))
     }
 }

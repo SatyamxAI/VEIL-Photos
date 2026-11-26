@@ -94,6 +94,7 @@ internal const val SettingsCategoryPrefix = "settings/"
 internal fun settingsCategoryPage(category: SettingsCategory) = SettingsCategoryPrefix + category.key
 internal const val SettingsLicenses = "licenses"
 internal const val SettingsExcluded = "excluded"
+internal const val SettingsCloudPoc = "cloud-poc"
 
 internal data class AlbumRequest(val move: Boolean, val items: List<MediaItem>)
 

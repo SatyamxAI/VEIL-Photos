@@ -144,7 +144,7 @@ object VaultCrypto {
                 raf.seek(0)
                 raf.readFully(magic)
                 val v1 = magic.contentEquals(MagicV1)
-                require(v1 || magic.contentEquals(Magic)) { "Not a Lumen vault file" }
+                require(v1 || magic.contentEquals(Magic)) { "Not a VEIL vault file" }
                 val fileId = ByteArray(8).also(raf::readFully)
                 val headerLength = raf.readInt()
                 val headerOffset = raf.filePointer

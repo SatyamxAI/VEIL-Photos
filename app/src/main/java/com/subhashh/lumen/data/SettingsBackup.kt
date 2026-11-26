@@ -35,7 +35,7 @@ object SettingsBackup {
                 if (entry != null) settings.put(key, entry)
             }
             val json = JSONObject()
-                .put("app", "Lumen")
+                .put("app", "VEIL")
                 .put("format", Format)
                 .put("exportedAt", System.currentTimeMillis())
                 .put("settings", settings)
@@ -58,7 +58,7 @@ object SettingsBackup {
         runCatching {
             val text = context.contentResolver.openInputStream(uri)?.use { it.readBytes().decodeToString() } ?: return@runCatching null
             val json = JSONObject(text)
-            if (json.optString("app") != "Lumen") return@runCatching null
+            if (json.optString("app") != "VEIL") return@runCatching null
             val settings = json.getJSONObject("settings")
             context.getSharedPreferences(PrefsName, Context.MODE_PRIVATE).edit(commit = true) {
                 clear()

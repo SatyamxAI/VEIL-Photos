@@ -23,7 +23,7 @@ android {
 
     defaultConfig {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-        applicationId = "com.subhashh.lumen"
+        applicationId = "com.veil.photos"
         // Android 11: All files access (hidden folders) and MediaStore trash.
         minSdk = 30
         targetSdk = 37
@@ -220,6 +220,7 @@ dependencies {
 
     // Smart Search, text, faces and subtitles: Lumen AI (Maven Central, or ../lumen-ai: see settings.gradle.kts).
     implementation(libs.lumen.ai)
+    implementation(project(":cloud"))
     // The Lab drives LiteRT directly for its head-to-heads.
     if (hasLab) {
         debugImplementation(libs.litert) { exclude(group = "com.google.android.play") }

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  Lumen's English text. Translations live in values-<language>/strings.xml and are edited on
+  VEIL's English text. Translations live in values-<language>/strings.xml and are edited on
   Weblate; keep placeholders (%1$s, %2$d) and plural forms as they are.
 --><resources>
     <string name="common_cancel">取消</string>
@@ -103,7 +103,7 @@
     <string name="main_view_grid">网格</string>
     <string name="main_view_square">正方形</string>
     <string name="main_view_aspect_ratio">宽高比</string>
-    <string name="main_unlock_lumen">解锁 Lumen</string>
+    <string name="main_unlock_VEIL">解锁 VEIL</string>
     <string name="main_pick_choose_photos">选择照片</string>
     <string name="main_pick_choose_a_photo">选择一张照片</string>
     <string name="main_pick_choose_videos">选择视频</string>
@@ -120,10 +120,10 @@
     <string name="main_favorites_import_found">共 %2$d 项，找到 %1$d 项；正在收藏 %3$d 项</string>
     <string name="main_settings_exported">设置已导出</string>
     <string name="main_backup_save_failed">无法保存备份</string>
-    <string name="main_backup_bad_file">这不是 Lumen 备份</string>
+    <string name="main_backup_bad_file">这不是 VEIL 备份</string>
     <string name="main_settings_restored">设置已恢复</string>
     <string name="main_all_files_title">隐藏功能需要“所有文件访问”权限</string>
-    <string name="main_all_files_message">Android 的媒体索引会主动跳过隐藏照片，因此 Lumen 需要直接访问存储空间才能隐藏或显示这些照片。所有内容始终保留在你的手机上。</string>
+    <string name="main_all_files_message">Android 的媒体索引会主动跳过隐藏照片，因此 VEIL 需要直接访问存储空间才能隐藏或显示这些照片。所有内容始终保留在你的手机上。</string>
     <string name="main_open_settings">打开设置</string>
     <string name="main_reset_lock_title">重置“已隐藏”的锁定方式？</string>
     <string name="main_reset_lock_message">你的手机未设置屏幕锁定，因此任何拿到手机的人都能执行此操作。隐藏照片会继续保持隐藏；接下来你需要设置新的锁定方式。</string>
@@ -137,7 +137,7 @@
         <item quantity="other">取消隐藏 %1$d 个文件夹？</item>
     </plurals>
     <plurals name="main_unhide_folders_message">
-        <item quantity="other">这些文件夹是整体隐藏的，因此其中全部 %1$d 项内容都会重新显示在 Lumen 图库和其他相册应用中。</item>
+        <item quantity="other">这些文件夹是整体隐藏的，因此其中全部 %1$d 项内容都会重新显示在 VEIL 图库和其他相册应用中。</item>
     </plurals>
     <string name="main_hidden_encrypted_find">已隐藏并加密，可在“精选集 → 已隐藏”中找到</string>
     <string name="main_hidden_find">已隐藏，可在“精选集 → 已隐藏”中找到</string>
@@ -149,18 +149,18 @@
         <item quantity="other">隐藏 %1$d 个文件夹？</item>
     </plurals>
     <plurals name="main_hide_folder_encrypt_message">
-        <item quantity="other">其中全部 %1$d 项内容都会加密存入 Lumen 保险箱，其他应用无法查看。你可以在“精选集 → 已隐藏”中找到它们。</item>
+        <item quantity="other">其中全部 %1$d 项内容都会加密存入 VEIL 保险箱，其他应用无法查看。你可以在“精选集 → 已隐藏”中找到它们。</item>
     </plurals>
     <plurals name="main_hide_folders_encrypt_message">
-        <item quantity="other">这些文件夹中的全部 %1$d 项内容都会加密存入 Lumen 保险箱，其他应用无法查看。你可以在“精选集 → 已隐藏”中找到它们。</item>
+        <item quantity="other">这些文件夹中的全部 %1$d 项内容都会加密存入 VEIL 保险箱，其他应用无法查看。你可以在“精选集 → 已隐藏”中找到它们。</item>
     </plurals>
     <plurals name="main_hide_folder_message">
-        <item quantity="other">其中全部 %1$d 项内容都会从 Lumen 图库及使用 Android 媒体索引的应用（如 Google 相册）中隐藏。文件管理器和直接读取存储空间的相册应用仍可查看它们。你可以在“精选集 → 已隐藏”中找到它们。</item>
+        <item quantity="other">其中全部 %1$d 项内容都会从 VEIL 图库及使用 Android 媒体索引的应用（如 Google 相册）中隐藏。文件管理器和直接读取存储空间的相册应用仍可查看它们。你可以在“精选集 → 已隐藏”中找到它们。</item>
     </plurals>
     <plurals name="main_hide_folders_message">
-        <item quantity="other">这些文件夹中的全部 %1$d 项内容都会从 Lumen 图库及使用 Android 媒体索引的应用（如 Google 相册）中隐藏。文件管理器和直接读取存储空间的相册应用仍可查看它们。你可以在“精选集 → 已隐藏”中找到它们。</item>
+        <item quantity="other">这些文件夹中的全部 %1$d 项内容都会从 VEIL 图库及使用 Android 媒体索引的应用（如 Google 相册）中隐藏。文件管理器和直接读取存储空间的相册应用仍可查看它们。你可以在“精选集 → 已隐藏”中找到它们。</item>
     </plurals>
-    <string name="main_vault_wrong_lock">此保险箱使用另一组 Lumen 解锁凭据创建；请输入创建时的凭据以打开</string>
+    <string name="main_vault_wrong_lock">此保险箱使用另一组 VEIL 解锁凭据创建；请输入创建时的凭据以打开</string>
     <string name="main_vault_partial_encrypt">已完成 %1$d 项，另有 %2$d 项无法加密，已保持原样</string>
     <string name="main_vault_partial_decrypt">已完成 %1$d 项，另有 %2$d 项无法解密，已保持原样</string>
     <string name="main_encrypt_hidden_on">已开启“加密隐藏内容”</string>
@@ -194,12 +194,12 @@
     <string name="main_merge_people_message_named">%1$s 和 %2$s 的照片将归为同一人物，姓名设为 %3$s。</string>
     <string name="main_merge_people_message">%1$s 和 %2$s 的照片将归为同一人物。</string>
     <string name="main_biometrics_missing">请先在手机设置中录入指纹或面部</string>
-    <string name="main_lock_needed_for_encrypt">请先设置 Lumen 锁（隐私与安全 → 设置 Lumen 锁）</string>
+    <string name="main_lock_needed_for_encrypt">请先设置 VEIL 锁（隐私与安全 → 设置 VEIL 锁）</string>
     <string name="main_encrypt_hidden_title">加密隐藏内容？</string>
     <plurals name="main_encrypt_hidden_message_count">
-        <item quantity="other">%1$d 项隐藏内容将移入加密保险箱，其他应用和文件管理器均无法读取（已排除的文件夹保持原样）。保险箱会保留在存储空间中，卸载 Lumen 后也不会消失；使用原来的 Lumen 解锁凭据即可再次打开。\n\n如果卸载 Lumen 后忘记解锁凭据，任何人都无法恢复这些文件。密码比简短的 PIN 码更安全。</item>
+        <item quantity="other">%1$d 项隐藏内容将移入加密保险箱，其他应用和文件管理器均无法读取（已排除的文件夹保持原样）。保险箱会保留在存储空间中，卸载 VEIL 后也不会消失；使用原来的 VEIL 解锁凭据即可再次打开。\n\n如果卸载 VEIL 后忘记解锁凭据，任何人都无法恢复这些文件。密码比简短的 PIN 码更安全。</item>
     </plurals>
-    <string name="main_encrypt_hidden_message_all">所有隐藏内容将移入加密保险箱，其他应用和文件管理器均无法读取（已排除的文件夹保持原样）。保险箱会保留在存储空间中，卸载 Lumen 后也不会消失；使用原来的 Lumen 解锁凭据即可再次打开。\n\n如果卸载 Lumen 后忘记解锁凭据，任何人都无法恢复这些文件。密码比简短的 PIN 码更安全。</string>
+    <string name="main_encrypt_hidden_message_all">所有隐藏内容将移入加密保险箱，其他应用和文件管理器均无法读取（已排除的文件夹保持原样）。保险箱会保留在存储空间中，卸载 VEIL 后也不会消失；使用原来的 VEIL 解锁凭据即可再次打开。\n\n如果卸载 VEIL 后忘记解锁凭据，任何人都无法恢复这些文件。密码比简短的 PIN 码更安全。</string>
     <string name="main_encrypt">加密</string>
     <string name="main_decrypt_hidden_title">停止加密隐藏内容？</string>
     <string name="main_decrypt_hidden_message">保险箱中的所有内容将解密并恢复到原位置，采用普通隐藏方式：不显示在图库中，但文件管理器和部分相册应用仍可查看。</string>
@@ -263,7 +263,7 @@
     <string name="main_move_to_album">移动到相册</string>
     <string name="main_copy_to_album">复制到相册</string>
     <string name="main_app_lock_on">应用锁已开启</string>
-    <string name="main_lock_changed">Lumen 锁定方式已更改</string>
+    <string name="main_lock_changed">VEIL 锁定方式已更改</string>
     <string name="main_hf_token_title">Hugging Face 令牌</string>
     <string name="main_renamed_to">已重命名为 %1$s</string>
     <string name="main_rename_failed">无法重命名：该名称可能已被使用</string>
@@ -326,7 +326,7 @@
     <plurals name="main_items_selected">
         <item quantity="other">已选择 %1$d 项</item>
     </plurals>
-    <string name="main_permission_message">Lumen 需要访问你的照片和视频。所有内容均保留在此设备上。</string>
+    <string name="main_permission_message">VEIL 需要访问你的照片和视频。所有内容均保留在此设备上。</string>
     <string name="main_allow_access">允许访问</string>
     <string name="main_search_section_names">名称、文件夹和日期</string>
     <string name="main_search_section_captions">说明</string>
@@ -345,12 +345,12 @@
     <string name="settings_clear">清除</string>
     <string name="settings_no_match">没有与“%1$s”匹配的设置。</string>
     <string name="settings_results">结果</string>
-    <string name="settings_update_available">Lumen %1$s 已可下载</string>
-    <string name="main_update_message">Lumen 新版本已可下载。</string>
+    <string name="settings_update_available">VEIL %1$s 已可下载</string>
+    <string name="main_update_message">VEIL 新版本已可下载。</string>
     <string name="main_update_view">查看更新</string>
     <string name="main_update_later">稍后</string>
-    <string name="main_star_title">喜欢 Lumen 吗？</string>
-    <string name="main_star_message">Lumen 免费提供，由一人开发。在 GitHub 上点个 Star，可以帮助更多人发现它。</string>
+    <string name="main_star_title">喜欢 VEIL 吗？</string>
+    <string name="main_star_message">VEIL 免费提供，由一人开发。在 GitHub 上点个 Star，可以帮助更多人发现它。</string>
     <string name="main_star_confirm">在 GitHub 上点 Star</string>
     <string name="main_star_later">暂不</string>
     <string name="settings_app_lock_on">应用锁已开启</string>
@@ -396,7 +396,7 @@
     <string name="settings_kw_slide_transition">幻灯片 淡入淡出 滑动</string>
     <string name="settings_kw_slide_shuffle">幻灯片 随机 顺序</string>
     <string name="settings_kw_slide_repeat">幻灯片 循环</string>
-    <string name="settings_kw_lumen_lock">PIN 图案 密码 修改 设置 解锁密码</string>
+    <string name="settings_kw_VEIL_lock">PIN 图案 密码 修改 设置 解锁密码</string>
     <string name="settings_kw_biometrics">生物识别 解锁 指纹 面部</string>
     <string name="settings_kw_app_lock">锁定 应用 打开 保护</string>
     <string name="settings_kw_lock_after">超时 分钟 应用锁</string>
@@ -449,7 +449,7 @@
     <string name="settings_curved_edge_subtitle">将快速滚动滑块移出可能无法响应触摸的曲面边缘</string>
     <string name="settings_group_folders">文件夹</string>
     <string name="settings_excluded_folders">已排除的文件夹</string>
-    <string name="settings_excluded_folders_subtitle">Lumen 忽略的文件夹</string>
+    <string name="settings_excluded_folders_subtitle">VEIL 忽略的文件夹</string>
     <string name="settings_none">无</string>
     <string name="settings_group_photos">照片</string>
     <string name="settings_hdr_footer">Ultra HDR 照片的高光可比普通白色更亮。「匹配亮度」遵循你设置的屏幕亮度；「完整 HDR」会像 Chrome 一样，在显示 HDR 照片或视频时将屏幕亮度调至最高。</string>
@@ -459,7 +459,7 @@
     <string name="settings_film_strip">胶片条</string>
     <string name="settings_swipe_up_details">上滑查看详情</string>
     <string name="settings_group_location">位置</string>
-    <string name="settings_maps_footer">在照片详情中用地图显示拍摄地点。地图图块从 OpenFreeMap 下载（使用 OpenStreetMap 数据）：该服务只能获知显示的地图区域，无法获知其他信息。关闭后仅显示地点名称和坐标，Lumen 也不会连接该服务。</string>
+    <string name="settings_maps_footer">在照片详情中用地图显示拍摄地点。地图图块从 OpenFreeMap 下载（使用 OpenStreetMap 数据）：该服务只能获知显示的地图区域，无法获知其他信息。关闭后仅显示地点名称和坐标，VEIL 也不会连接该服务。</string>
     <string name="settings_maps">地图</string>
     <string name="settings_group_videos">视频</string>
     <string name="settings_autoplay_videos">自动播放视频</string>
@@ -475,51 +475,51 @@
     <string name="settings_transition_fade">淡入淡出</string>
     <string name="settings_shuffle">随机播放</string>
     <string name="settings_repeat">循环播放</string>
-    <string name="settings_lumen_lock">Lumen 锁</string>
-    <string name="settings_lumen_lock_footer">Lumen 锁（PIN、图案或密码）用于保护「已隐藏」内容，开启应用锁后还可保护整个 Lumen。它独立于手机的锁屏密码。</string>
-    <string name="settings_change_lumen_lock">更改 Lumen 锁</string>
-    <string name="settings_set_up_lumen_lock">设置 Lumen 锁</string>
+    <string name="settings_VEIL_lock">VEIL 锁</string>
+    <string name="settings_VEIL_lock_footer">VEIL 锁（PIN、图案或密码）用于保护「已隐藏」内容，开启应用锁后还可保护整个 VEIL。它独立于手机的锁屏密码。</string>
+    <string name="settings_change_VEIL_lock">更改 VEIL 锁</string>
+    <string name="settings_set_up_VEIL_lock">设置 VEIL 锁</string>
     <string name="settings_biometrics">指纹或面部识别</string>
     <string name="settings_biometrics_subtitle">更快解锁</string>
     <string name="settings_app_lock">应用锁</string>
-    <string name="settings_app_lock_subtitle">打开 Lumen 时需要解锁</string>
+    <string name="settings_app_lock_subtitle">打开 VEIL 时需要解锁</string>
     <string name="settings_lock_after">自动锁定时间</string>
     <string name="settings_lock_immediately">立即</string>
     <plurals name="settings_lock_minutes">
         <item quantity="other">%d 分钟</item>
     </plurals>
     <string name="settings_hidden">已隐藏</string>
-    <string name="settings_hidden_subtitle">不在图库和大多数应用中显示，并在 Lumen 内锁定</string>
+    <string name="settings_hidden_subtitle">不在图库和大多数应用中显示，并在 VEIL 内锁定</string>
     <string name="settings_encrypt_hidden">加密隐藏内容</string>
     <string name="settings_encrypt_hidden_subtitle">防止其他应用或文件管理器查看这些内容</string>
-    <string name="settings_encrypt_weak_lock">加密内容由你的 PIN 或图案保护。如果有人将 Lumen 的保险箱文件夹复制到其他设备，凭借足够的算力，仍可能破解 PIN 或图案。要获得更强的保护，请使用上方的「更改 Lumen 锁」并选择密码。</string>
+    <string name="settings_encrypt_weak_lock">加密内容由你的 PIN 或图案保护。如果有人将 VEIL 的保险箱文件夹复制到其他设备，凭借足够的算力，仍可能破解 PIN 或图案。要获得更强的保护，请使用上方的「更改 VEIL 锁」并选择密码。</string>
     <string name="settings_hidden_screenshots">允许截屏</string>
     <string name="settings_hidden_screenshots_subtitle">关闭后：「已隐藏」页面无法截屏或录屏，并在最近任务中显示为空白</string>
     <string name="settings_kw_hidden_screenshots">截屏 截图 录屏 最近任务 安全 隐藏 隐私</string>
     <string name="settings_group_android_permissions">Android 权限</string>
-    <string name="settings_permissions_footer">不授予这些权限也能使用 Lumen；授予后可启用所列功能。点击各项会打开 Android 设置。</string>
+    <string name="settings_permissions_footer">不授予这些权限也能使用 VEIL；授予后可启用所列功能。点击各项会打开 Android 设置。</string>
     <string name="settings_media_management">媒体管理</string>
     <string name="settings_media_management_subtitle">删除和收藏时无需每次确认</string>
     <string name="settings_all_files">所有文件访问权限</string>
     <string name="settings_all_files_subtitle">用于隐藏文件夹、重命名相册和修改视频日期</string>
     <string name="settings_location_in_photos">照片位置信息</string>
     <string name="settings_location_in_photos_subtitle">显示照片的拍摄地点</string>
-    <string name="settings_group_lumen_backup">Lumen 备份</string>
+    <string name="settings_group_VEIL_backup">VEIL 备份</string>
     <string name="settings_backup_footer">备份不包含「已隐藏」的解锁凭据，因此无法通过备份解锁隐藏内容。</string>
     <string name="settings_export_row">导出设置…</string>
     <string name="settings_export_subtitle">设置、相册排列和收藏</string>
     <string name="settings_import_row">导入设置…</string>
-    <string name="settings_import_subtitle">从 Lumen 备份文件导入</string>
+    <string name="settings_import_subtitle">从 VEIL 备份文件导入</string>
     <string name="settings_group_other_apps">从其他应用导入</string>
     <string name="settings_import_favorites_row">导入收藏…</string>
     <string name="settings_import_favorites_subtitle">从 Fossify Gallery（.txt）或 Aves（.json）导入</string>
     <string name="settings_group_open_source">开源</string>
-    <string name="settings_open_source_footer">Lumen 免费且开源。欢迎在 GitHub 上报告问题或提出建议。</string>
+    <string name="settings_open_source_footer">VEIL 免费且开源。欢迎在 GitHub 上报告问题或提出建议。</string>
     <string name="settings_report_bug">报告问题</string>
     <string name="settings_group_language">语言</string>
-    <string name="settings_language_footer">Lumen 由志愿者通过 Weblate 翻译。任何人都可以添加或修正译文。</string>
+    <string name="settings_language_footer">VEIL 由志愿者通过 Weblate 翻译。任何人都可以添加或修正译文。</string>
     <string name="settings_language">语言</string>
-    <string name="settings_translate">帮助翻译 Lumen</string>
+    <string name="settings_translate">帮助翻译 VEIL</string>
     <string name="settings_licenses">开源许可证</string>
     <string name="settings_version">版本</string>
     <string name="settings_chip">芯片</string>
@@ -529,8 +529,8 @@
     <string name="settings_developer_already_on">开发者选项已开启</string>
     <string name="settings_developer_now_on">开发者选项已开启，可在设置中找到</string>
     <string name="settings_software_update">软件更新</string>
-    <string name="settings_software_update_footer">更新来自 Lumen 在 GitHub 上发布的版本。检查更新时仅向 GitHub 查询最新版本，不会发送有关你或照片的任何信息。</string>
-    <string name="settings_update_lumen_version">Lumen %1$s</string>
+    <string name="settings_software_update_footer">更新来自 VEIL 在 GitHub 上发布的版本。检查更新时仅向 GitHub 查询最新版本，不会发送有关你或照片的任何信息。</string>
+    <string name="settings_update_VEIL_version">VEIL %1$s</string>
     <string name="settings_update_check_now">立即检查</string>
     <string name="settings_update_checking">正在检查…</string>
     <string name="settings_update_downloading">正在下载 %1$d%%</string>
@@ -538,13 +538,13 @@
     <string name="settings_update_up_to_date">已是最新版本</string>
     <string name="settings_update_no_releases">暂无发布版本</string>
     <string name="settings_update_check_failed">无法检查更新</string>
-    <string name="settings_update_confirm_title">安装 Lumen %1$s？</string>
+    <string name="settings_update_confirm_title">安装 VEIL %1$s？</string>
     <string name="settings_update_confirm_message_size">将从 GitHub 下载更新（%1$.0f MB），随后 Android 会提示安装。</string>
     <string name="settings_update_confirm_message">将从 GitHub 下载更新，随后 Android 会提示安装。</string>
     <string name="settings_update_check_automatically">自动检查</string>
-    <string name="settings_update_check_automatically_subtitle">每天打开 Lumen 时检查一次</string>
-    <string name="settings_update_allow_install">请允许 Lumen 安装应用，然后再次点击「安装」</string>
-    <string name="settings_update_not_signed">此更新的签名与当前安装的 Lumen 不一致，因此未安装</string>
+    <string name="settings_update_check_automatically_subtitle">每天打开 VEIL 时检查一次</string>
+    <string name="settings_update_allow_install">请允许 VEIL 安装应用，然后再次点击「安装」</string>
+    <string name="settings_update_not_signed">此更新的签名与当前安装的 VEIL 不一致，因此未安装</string>
     <string name="settings_update_download_failed">无法下载更新</string>
     <string name="settings_developer_search_footer">按匹配方式将结果分组（名称、文件夹和日期；人物；照片中的文字；智能搜索）。每组先显示一行，点击「查看全部」可展开；智能搜索结果还会显示每张照片的排名和分数。</string>
     <string name="settings_search_details">搜索详情</string>
@@ -553,7 +553,7 @@
     <string name="settings_show_onboarding">显示首次使用引导</string>
     <string name="settings_developer_footer">隐藏后，需在“关于”中再次连续点击“版本”七次才会重新出现。</string>
     <string name="settings_show_developer_options">显示开发者选项</string>
-    <string name="settings_excluded_intro">Lumen 会忽略这些文件夹及其中的所有内容。文件仍保留在原位置，其他应用仍可看到。</string>
+    <string name="settings_excluded_intro">VEIL 会忽略这些文件夹及其中的所有内容。文件仍保留在原位置，其他应用仍可看到。</string>
     <string name="settings_group_excluded">已排除</string>
     <plurals name="settings_excluded_items">
         <item quantity="other">%d 项</item>
@@ -659,7 +659,7 @@
     <string name="smart_index_on_battery">使用电池时建立索引</string>
     <string name="smart_index_on_battery_subtitle">未充电时继续扫描，电量不足时停止</string>
     <string name="smart_unrestricted_battery">不限制电池使用</string>
-    <string name="smart_unrestricted_battery_subtitle">允许 Lumen 在后台继续建立索引，否则 Android 会限制后台处理</string>
+    <string name="smart_unrestricted_battery_subtitle">允许 VEIL 在后台继续建立索引，否则 Android 会限制后台处理</string>
     <string name="smart_video_text_title">视频中的文字</string>
     <string name="smart_video_text_short">短视频</string>
     <string name="smart_video_text_short_subtitle">不超过 1 分钟</string>
@@ -684,9 +684,9 @@
     <string name="smart_hf_token_remove_title">移除你的令牌？</string>
     <string name="smart_hf_token_remove_message">移除后，下载将不再使用此令牌。令牌仅加密保存在本机。</string>
     <string name="licenses_title">许可证</string>
-    <string name="licenses_intro">Lumen 免费且开源，采用 Apache 2.0 许可证。它建立在以下开源项目的成果之上，点击项目即可访问。</string>
+    <string name="licenses_intro">VEIL 免费且开源，采用 Apache 2.0 许可证。它建立在以下开源项目的成果之上，点击项目即可访问。</string>
     <string name="licenses_credits">致谢</string>
-    <string name="licenses_used_backdrop">Lumen 各处的 Liquid Glass 效果</string>
+    <string name="licenses_used_backdrop">VEIL 各处的 Liquid Glass 效果</string>
     <string name="licenses_used_liquid_glass_easy">标签栏中玻璃质感选中指示器的动画</string>
     <string name="licenses_used_telephoto">大尺寸照片的缩放与分块加载</string>
     <string name="licenses_used_coil">图片加载</string>
@@ -737,13 +737,13 @@
     <string name="licenses_used_geonames">为照片拍摄位置提供离线地名</string>
     <string name="licenses_used_siglip">智能搜索（精准）：理解照片内容的模型</string>
     <string name="licenses_used_openclip">智能搜索（快速）</string>
-    <string name="licenses_used_immich">Lumen 的搜索模型由其导出的 ONNX 模型转换而来；未使用 Immich 的代码</string>
+    <string name="licenses_used_immich">VEIL 的搜索模型由其导出的 ONNX 模型转换而来；未使用 Immich 的代码</string>
     <string name="licenses_used_ocr">读取照片和视频中的文字</string>
     <string name="licenses_used_yunet">检测人脸</string>
     <string name="licenses_used_sface">区分不同人脸，按人物归类</string>
     <string name="licenses_used_whistle">字幕：在手机上将语音转换为文字</string>
     <string name="licenses_used_silero">字幕：检测有人说话的片段</string>
-    <string name="licenses_used_onnx_runtime">在手机上运行 Lumen 的大部分模型</string>
+    <string name="licenses_used_onnx_runtime">在手机上运行 VEIL 的大部分模型</string>
     <string name="licenses_used_litert">在手机 GPU 上运行模型</string>
     <string name="licenses_used_ram">为“可能包含”和搜索建议提供词汇</string>
     <string name="licenses_used_maplibre">在照片详情中绘制地图</string>
@@ -851,7 +851,7 @@
     </plurals>
     <string name="components_adjust">调整</string>
     <string name="components_selected">已选择</string>
-    <string name="app_cant_open_file">Lumen 无法打开此文件。</string>
+    <string name="app_cant_open_file">VEIL 无法打开此文件。</string>
     <string name="app_appearance_system">跟随系统</string>
     <string name="app_appearance_light">浅色</string>
     <string name="app_appearance_dark">深色</string>
@@ -864,7 +864,7 @@
     <string name="onboarding_no_google_detail">无广告、无跟踪、无需 Google Play 服务</string>
     <string name="onboarding_get_started">开始使用</string>
     <string name="onboarding_photos_title">你的照片</string>
-    <string name="onboarding_photos_subtitle">Lumen 会显示手机上已有的照片和视频，不会上传任何内容。</string>
+    <string name="onboarding_photos_subtitle">VEIL 会显示手机上已有的照片和视频，不会上传任何内容。</string>
     <string name="onboarding_photos_videos">照片和视频</string>
     <string name="onboarding_photos_videos_detail">用于显示图库</string>
     <string name="onboarding_optional">可选</string>
@@ -876,10 +876,10 @@
     <string name="onboarding_media_management">媒体管理</string>
     <string name="onboarding_media_management_detail">删除和收藏时无需每次确认</string>
     <string name="onboarding_unrestricted_battery">不限制电池使用</string>
-    <string name="onboarding_unrestricted_battery_detail">离开 Lumen 后继续建立索引</string>
+    <string name="onboarding_unrestricted_battery_detail">离开 VEIL 后继续建立索引</string>
     <string name="onboarding_allow_access">允许访问</string>
     <string name="onboarding_look_title">外观</string>
-    <string name="onboarding_look_subtitle">选择 Lumen 的外观，随时可在设置中更改。</string>
+    <string name="onboarding_look_subtitle">选择 VEIL 的外观，随时可在设置中更改。</string>
     <string name="onboarding_theme">主题</string>
     <string name="onboarding_theme_detail">跟随手机设置，或始终使用浅色或深色</string>
     <string name="onboarding_liquid_glass">Liquid Glass</string>
@@ -905,7 +905,7 @@
     <string name="onboarding_download_button">在后台下载 · %1$s</string>
     <string name="onboarding_megabytes">%1$,d MB</string>
     <string name="onboarding_schedule_title">建立索引的时间</string>
-    <string name="onboarding_schedule_subtitle">Lumen 会在后台扫描一次照片，请选择运行时间。</string>
+    <string name="onboarding_schedule_subtitle">VEIL 会在后台扫描一次照片，请选择运行时间。</string>
     <string name="onboarding_while_charging">充电时</string>
     <string name="onboarding_while_charging_detail">手机接通电源时运行</string>
     <string name="onboarding_overnight">夜间</string>
@@ -966,8 +966,8 @@
     <string name="hidden_vault_seconds_left">预计剩余 %1$d 秒</string>
     <string name="hidden_vault_minutes_left">预计剩余 %1$d 分钟</string>
     <string name="hidden_vault_hours_left">预计剩余 %1$d 小时 %2$d 分钟</string>
-    <string name="hidden_vault_encrypt_note">每个文件加密后都会先校验，再删除原文件。请保持 Lumen 打开。</string>
-    <string name="hidden_vault_decrypt_note">文件将恢复到原来的位置，并继续保持隐藏。请保持 Lumen 打开。</string>
+    <string name="hidden_vault_encrypt_note">每个文件加密后都会先校验，再删除原文件。请保持 VEIL 打开。</string>
+    <string name="hidden_vault_decrypt_note">文件将恢复到原来的位置，并继续保持隐藏。请保持 VEIL 打开。</string>
     <string name="hidden_wrong_pin">PIN 码错误</string>
     <string name="hidden_wrong_pattern">图案错误</string>
     <string name="hidden_wrong_password">密码错误</string>
@@ -1030,16 +1030,16 @@
     <string name="smart_faces_quality">识别模式</string>
     <string name="smart_faces_no_npu">未检测到兼容的 NPU。精准模式需要受支持的骁龙 NPU。</string>
     <string name="main_faces_upgrade_title">更精准的人脸识别</string>
-    <string name="main_faces_upgrade_message">你手机的 NPU 可以运行准确度更高的人脸模型（%1$s）。Lumen 会通过 Wi-Fi 下载模型，并重新识别人脸：保留你已命名的人物，其余人脸将重新分组。</string>
+    <string name="main_faces_upgrade_message">你手机的 NPU 可以运行准确度更高的人脸模型（%1$s）。VEIL 会通过 Wi-Fi 下载模型，并重新识别人脸：保留你已命名的人物，其余人脸将重新分组。</string>
     <string name="main_faces_upgrade_confirm">更新</string>
     <string name="main_faces_upgrade_later">暂不</string>
     <string name="smart_runs_on_npu">NPU · %1$s</string>
     <string name="smart_runs_on_gpu">GPU</string>
     <string name="smart_runs_on_cpu">CPU</string>
     <string name="smart_runs_on_npu_ready">此手机已下载 NPU 版本模型，新照片将使用 NPU 建立索引。</string>
-    <string name="smart_runs_on_npu_waiting">Lumen 打开期间，会通过 Wi-Fi 下载适用于此手机的 NPU 版本模型。</string>
+    <string name="smart_runs_on_npu_waiting">VEIL 打开期间，会通过 Wi-Fi 下载适用于此手机的 NPU 版本模型。</string>
     <string name="smart_runs_on_needs_accurate">此手机的 NPU 仅支持精准模式模型。</string>
-    <string name="smart_runs_on_npu_failed">NPU 未通过 Lumen 的检查，因此不会使用：%1$s。Lumen 更新后会重试。</string>
+    <string name="smart_runs_on_npu_failed">NPU 未通过 VEIL 的检查，因此不会使用：%1$s。VEIL 更新后会重试。</string>
     <string name="settings_group_info">关于 %1$s</string>
     <string name="reminder_menu">设置照片提醒…</string>
     <string name="reminder_dialog_title">提醒我</string>
@@ -1049,9 +1049,9 @@
     <string name="reminder_note_hint">描述</string>
     <string name="reminder_set">设置</string>
     <string name="reminder_in_past">请选择未来的时间。</string>
-    <string name="reminder_not_exact">Android 可能会延迟几分钟发送此提醒。若要准时提醒，请为 Lumen 开启“闹钟和提醒”权限。</string>
+    <string name="reminder_not_exact">Android 可能会延迟几分钟发送此提醒。若要准时提醒，请为 VEIL 开启“闹钟和提醒”权限。</string>
     <string name="reminder_saved">已设置提醒：%1$s</string>
-    <string name="reminder_notifications_off">已设置提醒，但 Lumen 无法显示通知。请在应用信息中允许通知。</string>
+    <string name="reminder_notifications_off">已设置提醒，但 VEIL 无法显示通知。请在应用信息中允许通知。</string>
     <string name="reminder_photo_gone">此照片已不在你的图库中。</string>
     <string name="reminder_channel">照片提醒</string>
     <string name="reminder_channel_description">你为照片设置的提醒</string>
@@ -1059,7 +1059,7 @@
         <item quantity="other">看看这 %d 张照片</item>
     </plurals>
     <string name="settings_photo_reminders">照片提醒</string>
-    <string name="settings_photo_reminders_footer">在照片查看器的 ⋯ 菜单和所选照片的菜单中添加“设置照片提醒…”。到达设定时间后，Lumen 会发送包含照片和描述的通知。</string>
+    <string name="settings_photo_reminders_footer">在照片查看器的 ⋯ 菜单和所选照片的菜单中添加“设置照片提醒…”。到达设定时间后，VEIL 会发送包含照片和描述的通知。</string>
     <string name="settings_kw_photo_reminders">提醒 通知 闹钟 照片 开发者 remind reminder notification alarm photo developer</string>
     <string name="settings_reminders_waiting">待触发的提醒</string>
     <string name="settings_reminders_waiting_footer">点按提醒即可取消。</string>

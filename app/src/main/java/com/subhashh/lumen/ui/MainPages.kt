@@ -219,6 +219,10 @@ internal fun BoxScope.MainPages(
                 nav.settingsPage == SettingsLicenses -> LicensesScreen(
                     contentPadding = PaddingValues(top = statusTop + 72.dp, bottom = navBottom + 96.dp),
                 )
+                nav.settingsPage == SettingsCloudPoc -> com.veil.cloud.poc.Phase1PocScreen(
+                    contentPadding = PaddingValues(top = statusTop + 72.dp, bottom = navBottom + 96.dp),
+                    onBack = { settingsPage = settingsCategoryPage(SettingsCategory.Backup) },
+                )
                 nav.settingsPage == SettingsMain || nav.settingsPage?.startsWith(SettingsCategoryPrefix) == true -> SettingsScreen(
                     category = SettingsCategory.of(nav.settingsPage?.removePrefix(SettingsCategoryPrefix)),
                     highlight = settingsHighlight,
@@ -228,6 +232,7 @@ internal fun BoxScope.MainPages(
                     },
                     contentPadding = PaddingValues(top = statusTop + 72.dp, bottom = navBottom + 96.dp),
                     onOpenLicenses = { settingsPage = SettingsLicenses },
+                    onOpenCloudPoc = { settingsPage = SettingsCloudPoc },
                     onConfirm = { confirmation = it },
                     onEnterHfToken = { enteringHfToken = true },
                     hfTokenVersion = hfTokenVersion,
@@ -298,7 +303,7 @@ internal fun BoxScope.MainPages(
                         }
                     },
                     onExport = {
-                        exportLauncher.launch("Lumen settings ${java.time.LocalDate.now()}.json")
+                        exportLauncher.launch("VEIL settings ${java.time.LocalDate.now()}.json")
                     },
                     onImportFavorites = {
                         favoritesLauncher.launch(arrayOf("text/plain", "application/json", "application/octet-stream"))
