@@ -8,9 +8,9 @@ concurrency:
   group: tests-${{ github.ref }}
   cancel-in-progress: true
 jobs:
-  test:
+  build-librclone:
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 25
     permissions:
       contents: read
     steps:
@@ -18,29 +18,15 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: lumen-ai at its pinned commit
-        run: |
-          commit=$(tr -d '[:space:]' < .github/lumen-ai.commit)
-          git init -q ../lumen-ai
-          git -C ../lumen-ai fetch -q --depth 1 https://github.com/subhashhhhhh/lumen-ai.git "$commit"
-          git -C ../lumen-ai checkout -q FETCH_HEAD
-
       - uses: actions/setup-go@v5
         with:
           go-version: "1.26.x"
 
-      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
-        with:
-          distribution: temurin
-          java-version: |
-            27
-            17
-
-      - name: SDK, NDK and CMake
+      - name: Install Android NDK 30
         run: |
           sdkmanager=$(ls -d "$ANDROID_HOME"/cmdline-tools/*/bin/sdkmanager | sort -V | tail -1)
           yes | "$sdkmanager" --licenses > /dev/null || true
-          "$sdkmanager" "platforms;android-37.0" "ndk;30.0.16248370" "cmake;4.1.2" > /dev/null
+          "$sdkmanager" "ndk;30.0.16248370" > /dev/null
 
       - name: Cache compiled veilbridge.aar
         id: cache-aar
@@ -56,7 +42,6 @@ jobs:
         run: |
           set -e
           export ANDROID_NDK_HOME="$ANDROID_HOME/ndk/30.0.16248370"
-          echo "Using ANDROID_HOME=$ANDROID_HOME ANDROID_NDK_HOME=$ANDROID_NDK_HOME"
           git clone --depth 1 --branch v1.76.0 https://github.com/rclone/rclone.git ../rclone-src
           cp -r librclone/go/veilbridge ../rclone-src/librclone/veilbridge
           cp -r librclone/go/stock_probe ../rclone-src/librclone/stock_probe
@@ -84,7 +69,52 @@ jobs:
               github.com/rclone/rclone/librclone/veilbridge
           )
           ls -lh librclone/libs/veilbridge.aar | tee -a phase1-go-probe.txt
-          cat phase1-go-probe.txt >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Publish probe summary
+        run: cat phase1-go-probe.txt >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: veilbridge-aar
+          path: |
+            librclone/libs/veilbridge.aar
+            phase1-go-probe.txt
+          retention-days: 14
+
+  test-and-apk:
+    needs: build-librclone
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/download-artifact@d3f86a106a0bac45b5838078e36cf38b85af677262 # v4
+        with:
+          name: veilbridge-aar
+
+      - name: lumen-ai at its pinned commit
+        run: |
+          commit=$(tr -d '[:space:]' < .github/lumen-ai.commit)
+          git init -q ../lumen-ai
+          git -C ../lumen-ai fetch -q --depth 1 https://github.com/subhashhhhhh/lumen-ai.git "$commit"
+          git -C ../lumen-ai checkout -q FETCH_HEAD
+
+      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
+        with:
+          distribution: temurin
+          java-version: |
+            27
+            17
+
+      - name: SDK, NDK and CMake
+        run: |
+          sdkmanager=$(ls -d "$ANDROID_HOME"/cmdline-tools/*/bin/sdkmanager | sort -V | tail -1)
+          yes | "$sdkmanager" --licenses > /dev/null || true
+          "$sdkmanager" "platforms;android-37.0" "ndk;30.0.16248370" "cmake;4.1.2" > /dev/null
 
       - uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a # v4
 
@@ -98,9 +128,9 @@ jobs:
         run: |
           run() {
             ./gradlew :app:testDebugUnitTest :cloud:testDebugUnitTest :lumen-ai:ai:testDebugUnitTest --no-daemon --continue \
-              -Porg.gradle.java.installations.fromEnv=JAVA_HOME_27_X64
+              -Porg.gradle.java.installations.fromEnv=JAVA_HOME_27_X64 "$@"
           }
-          run || { grep -rqs MavenArtifactFetcher app/build/test-results && run; }
+          run || { sleep 5; run --refresh-dependencies --info; }
 
       - name: Build Phase 1 PoC Debug APK
         run: ./gradlew :app:assembleDebug --no-daemon
@@ -128,9 +158,6 @@ jobs:
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always()
         with:
-          name: VEIL-Phase1-PoC-Artifacts
-          path: |
-            app/build/outputs/apk/debug/*.apk
-            librclone/libs/veilbridge.aar
-            phase1-go-probe.txt
+          name: VEIL-Phase1-PoC-Debug-APK
+          path: app/build/outputs/apk/debug/*.apk
           retention-days: 14
