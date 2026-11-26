@@ -48,6 +48,11 @@ func TestEmpiricalStockVsVeilbridgeRC(t *testing.T) {
 		t.Logf("RPC %s -> %d OK", m.name, res.Status)
 	}
 
+	if rc.Calls.Get("sync/copy") == nil || rc.Calls.Get("operations/copyfile") == nil {
+		t.Fatalf("expected sync/copy and operations/copyfile to be registered")
+	}
+	t.Logf("Verified sync/copy and operations/copyfile are registered in veilbridge")
+
 	// Verify stock gomobile wrapper symbol compatibility.
 	gomobileRes := gomobile.RcloneRPC("core/version", "{}")
 	if gomobileRes.Status != 200 {

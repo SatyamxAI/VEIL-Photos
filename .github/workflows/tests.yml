@@ -53,10 +53,10 @@ jobs:
 
       - name: Probe stock vs veilbridge RC & build veilbridge.aar (arm64 + x86_64)
         if: steps.cache-aar.outputs.cache-hit != 'true'
-        env:
-          ANDROID_NDK_HOME: ${{ env.ANDROID_HOME }}/ndk/30.0.16248370
         run: |
           set -e
+          export ANDROID_NDK_HOME="$ANDROID_HOME/ndk/30.0.16248370"
+          echo "Using ANDROID_HOME=$ANDROID_HOME ANDROID_NDK_HOME=$ANDROID_NDK_HOME"
           git clone --depth 1 --branch v1.76.0 https://github.com/rclone/rclone.git ../rclone-src
           cp -r librclone/go/veilbridge ../rclone-src/librclone/veilbridge
           cp -r librclone/go/stock_probe ../rclone-src/librclone/stock_probe
